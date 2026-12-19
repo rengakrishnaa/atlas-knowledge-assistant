@@ -1,0 +1,3414 @@
+{
+  "created": "2026-12-15T17:43:32.778177+00:00",
+  "judge": "openai/gpt-oss-120b, qwen/qwen3.8-27b",
+  "generator": "openai/gpt-oss-20b, qwen/qwen3.8-27b",
+  "strictness": 1,
+  "summary": {
+    "answer_relevancy": 0.872091612244898,
+    "answer_relevancy_n": 98,
+    "context_precision": 0.9475,
+    "context_precision_n": 100,
+    "context_recall": 0.98,
+    "context_recall_n": 100,
+    "correct_abstentions": 19,
+    "false_abstentions": 2
+  },
+  "sources": {
+    "People:1": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15.",
+    "People:2": "New full-time employees receive 20 paid annual leave days, prorated in their first year.",
+    "People:3": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations.",
+    "People:4": "Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date.",
+    "People:5": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment.",
+    "People:6": "Internal transfers require nine months in the current role and approval from both managers.",
+    "People:7": "Employees update their emergency contacts in People Hub under Personal details within seven days of a change.",
+    "People:8": "Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days.",
+    "Workplace:1": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone.",
+    "Workplace:2": "Remote work is allowed up to three days a week with manager approval.",
+    "Workplace:3": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes.",
+    "Workplace:4": "Visitors must present photo ID at reception and remain with their host throughout the visit.",
+    "Workplace:5": "Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day.",
+    "Workplace:6": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees.",
+    "Workplace:7": "Quiet booths are limited to 45 minutes per person per day. No advance booking is needed.",
+    "Workplace:8": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment.",
+    "Finance:1": "Submit travel expenses within 30 days of returning. Include receipts and a project code.",
+    "Finance:2": "Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval.",
+    "Finance:3": "The meal allowance for business travel is $55 per day. Alcohol is excluded.",
+    "Finance:4": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th.",
+    "Finance:5": "Purchases above $2,000 require a purchase order before the supplier starts work.",
+    "Finance:6": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours.",
+    "Finance:7": "Employees can claim home internet costs up to $40 monthly by attaching the latest invoice.",
+    "Finance:8": "Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval.",
+    "IT:1": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails.",
+    "IT:2": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails.",
+    "IT:3": "For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support.",
+    "IT:4": "Request a standard laptop replacement after 36 months through the Hardware catalog.",
+    "IT:5": "Software licenses must be requested in App Center with a business justification and cost center.",
+    "IT:6": "The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team.",
+    "IT:7": "Deleted files remain in the shared drive recycle bin for 30 days. Contact Storage Support for recovery assistance.",
+    "IT:8": "Loaner laptops are available from the IT counter for up to five business days with a repair ticket.",
+    "Support:1": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes.",
+    "Support:2": "Priority two incidents require acknowledgment within two business hours and daily customer updates.",
+    "Support:3": "Escalation notes must include the ticket number, customer impact and troubleshooting already performed.",
+    "Support:4": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three.",
+    "Support:5": "Refunds above $250 need supervisor approval. Record the reason in the billing ticket.",
+    "Support:6": "A post-incident review is due within three business days after a major incident ends. The incident lead owns it.",
+    "Support:7": "Use the Status Desk template for public outage notices. The communications lead must approve each notice.",
+    "Support:8": "Customers can reopen a closed support case within seven calendar days by replying to the closure email."
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "kind": "Direct",
+      "question": "How many unused leave days can I carry forward and when must I submit the balance?",
+      "expected": [
+        "People:1"
+      ],
+      "reference": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15.",
+      "answer": "Employees may carry forward up to 10 unused leave days into the next calendar year, and you must submit the balance by December 15.",
+      "retrieved": [
+        "People:1",
+        "Finance:1",
+        "People:2",
+        "People:4",
+        "People:3"
+      ],
+      "cited": [
+        "People:1"
+      ],
+      "tokens": 488,
+      "mode": "groq",
+      "ms": 1254,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.923744
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q002",
+      "kind": "Scenario",
+      "question": "I have 14 vacation days left. How many can I roll over and when is the cutoff?",
+      "expected": [
+        "People:1"
+      ],
+      "reference": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15.",
+      "answer": "You can roll over up to 10 of your remaining 14 vacation days into the next calendar year. The cutoff for submitting your balance is December 15.",
+      "retrieved": [
+        "People:1",
+        "People:2",
+        "Workplace:3",
+        "People:3",
+        "Finance:1"
+      ],
+      "cited": [
+        "People:1"
+      ],
+      "tokens": 542,
+      "mode": "groq",
+      "ms": 668,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.841135
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q003",
+      "kind": "Direct",
+      "question": "What is the annual leave allowance for new full-time employees?",
+      "expected": [
+        "People:2"
+      ],
+      "reference": "New full-time employees receive 20 paid annual leave days, prorated in their first year.",
+      "answer": "New full-time employees receive 20 paid annual leave days, prorated in their first year.",
+      "retrieved": [
+        "People:2",
+        "People:1",
+        "People:8",
+        "People:4",
+        "People:5"
+      ],
+      "cited": [
+        "People:2"
+      ],
+      "tokens": 466,
+      "mode": "groq",
+      "ms": 451,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.88363
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q004",
+      "kind": "Scenario",
+      "question": "If I join full time halfway through the year, do I get all 20 vacation days?",
+      "expected": [
+        "People:2"
+      ],
+      "reference": "New full-time employees receive 20 paid annual leave days, prorated in their first year.",
+      "answer": "No, you will receive a prorated amount of the 20 vacation days in your first year, not the full 20 days.",
+      "retrieved": [
+        "People:2",
+        "People:1",
+        "People:8",
+        "People:4",
+        "Finance:1"
+      ],
+      "cited": [
+        "People:2"
+      ],
+      "tokens": 488,
+      "mode": "groq",
+      "ms": 837,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.899002
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q005",
+      "kind": "Direct",
+      "question": "When does sick leave require a medical certificate and who receives it?",
+      "expected": [
+        "People:3"
+      ],
+      "reference": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations.",
+      "answer": "A medical certificate is required for sick leave that lasts more than three consecutive working days, and it should be sent to People Operations.",
+      "retrieved": [
+        "People:3",
+        "People:4",
+        "People:1",
+        "People:2",
+        "People:6"
+      ],
+      "cited": [
+        "People:3"
+      ],
+      "tokens": 484,
+      "mode": "groq",
+      "ms": 726,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.785562
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q006",
+      "kind": "Scenario",
+      "question": "I was out ill for four straight workdays. What paperwork do I owe and to whom?",
+      "expected": [
+        "People:3"
+      ],
+      "reference": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations.",
+      "answer": "You should submit a medical certificate to People Operations.",
+      "retrieved": [
+        "People:3",
+        "People:1",
+        "Finance:1",
+        "Finance:4"
+      ],
+      "cited": [
+        "People:3"
+      ],
+      "tokens": 457,
+      "mode": "groq",
+      "ms": 457,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.599105
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q007",
+      "kind": "Direct",
+      "question": "How long is paid parental leave and what notice is required?",
+      "expected": [
+        "People:4"
+      ],
+      "reference": "Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date.",
+      "answer": "Paid parental leave lasts 16 weeks, and employees must give HR at least six weeks’ notice before the leave starts.",
+      "retrieved": [
+        "People:4",
+        "People:2",
+        "People:1",
+        "People:3",
+        "Support:7"
+      ],
+      "cited": [
+        "People:4"
+      ],
+      "tokens": 476,
+      "mode": "groq",
+      "ms": 1086,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.908733
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q008",
+      "kind": "Scenario",
+      "question": "We're expecting a baby. When do I tell HR and how much paid time off can I take?",
+      "expected": [
+        "People:4"
+      ],
+      "reference": "Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date.",
+      "answer": "You should notify HR at least six weeks before the start date of your parental leave, and you are entitled to 16 paid weeks of parental leave.",
+      "retrieved": [
+        "People:4",
+        "People:2",
+        "People:1",
+        "Finance:4",
+        "Workplace:1"
+      ],
+      "cited": [
+        "People:4"
+      ],
+      "tokens": 518,
+      "mode": "groq",
+      "ms": 822,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.828372
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q009",
+      "kind": "Direct",
+      "question": "What is the learning allowance and who approves it?",
+      "expected": [
+        "People:5"
+      ],
+      "reference": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment.",
+      "answer": "The learning allowance covers approved courses up to $800 per calendar year, and it requires manager sign‑off before enrollment.",
+      "retrieved": [
+        "People:5",
+        "Finance:3"
+      ],
+      "cited": [
+        "People:5"
+      ],
+      "tokens": 381,
+      "mode": "groq",
+      "ms": 707,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.847425
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q010",
+      "kind": "Scenario",
+      "question": "Can I enroll in a $900 course first and get it fully reimbursed later?",
+      "expected": [
+        "People:5"
+      ],
+      "reference": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment.",
+      "answer": "No, you cannot enroll in a $900 course and expect it to be fully reimbursed. The learning allowance only covers approved courses up to $800 per calendar year, and you must obtain manager sign‑off before enrolling.",
+      "retrieved": [
+        "People:5",
+        "Finance:2",
+        "Support:5",
+        "People:2"
+      ],
+      "cited": [
+        "People:5"
+      ],
+      "tokens": 510,
+      "mode": "groq",
+      "ms": 1099,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.940782
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q011",
+      "kind": "Direct",
+      "question": "What are the requirements for an internal transfer?",
+      "expected": [
+        "People:6"
+      ],
+      "reference": "Internal transfers require nine months in the current role and approval from both managers.",
+      "answer": "To qualify for an internal transfer, you must have spent at least nine months in your current role and obtain approval from both your current manager and the manager of the new role.",
+      "retrieved": [
+        "People:6",
+        "Finance:1"
+      ],
+      "cited": [
+        "People:6"
+      ],
+      "tokens": 370,
+      "mode": "groq",
+      "ms": 7129,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.974753
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q012",
+      "kind": "Scenario",
+      "question": "I've spent eight months on this team. Can I switch teams yet, and whose permission will I need?",
+      "expected": [
+        "People:6"
+      ],
+      "reference": "Internal transfers require nine months in the current role and approval from both managers.",
+      "answer": "You cannot switch teams yet, because internal transfers require nine months in the current role. Once you reach that threshold, you would need approval from both your current manager and the manager of the team you wish to join.",
+      "retrieved": [
+        "People:6",
+        "IT:4",
+        "Support:5",
+        "IT:6"
+      ],
+      "cited": [
+        "People:6"
+      ],
+      "tokens": 492,
+      "mode": "groq",
+      "ms": 720,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.848137
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q013",
+      "kind": "Direct",
+      "question": "Where and when do employees update emergency contacts?",
+      "expected": [
+        "People:7"
+      ],
+      "reference": "Employees update their emergency contacts in People Hub under Personal details within seven days of a change.",
+      "answer": "Employees update their emergency contacts in People Hub under Personal details within seven days of a change.",
+      "retrieved": [
+        "People:7",
+        "Support:1",
+        "Support:2",
+        "IT:6",
+        "Workplace:1"
+      ],
+      "cited": [
+        "People:7"
+      ],
+      "tokens": 453,
+      "mode": "groq",
+      "ms": 6955,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.958659
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q014",
+      "kind": "Scenario",
+      "question": "My emergency contact changed yesterday. Which screen do I use and how soon?",
+      "expected": [
+        "People:7"
+      ],
+      "reference": "Employees update their emergency contacts in People Hub under Personal details within seven days of a change.",
+      "answer": "You should update your emergency contact in the People Hub, specifically on the Personal details screen, and you have up to seven days from the change to make the update.",
+      "retrieved": [
+        "People:7",
+        "Support:4",
+        "Workplace:5",
+        "IT:7",
+        "Support:7"
+      ],
+      "cited": [
+        "People:7"
+      ],
+      "tokens": 495,
+      "mode": "groq",
+      "ms": 7058,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.780098
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q015",
+      "kind": "Direct",
+      "question": "How much is the referral bonus and when is it paid?",
+      "expected": [
+        "People:8"
+      ],
+      "reference": "Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days.",
+      "answer": "Employees who refer a candidate receive a $500 bonus, which is paid after the new hire completes 90 days.",
+      "retrieved": [
+        "People:8",
+        "People:5",
+        "People:4",
+        "Support:5",
+        "People:2"
+      ],
+      "cited": [
+        "People:8"
+      ],
+      "tokens": 466,
+      "mode": "groq",
+      "ms": 7008,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.902217
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q016",
+      "kind": "Scenario",
+      "question": "My friend joined through my recommendation last week. When can I expect a payout and how much?",
+      "expected": [
+        "People:8"
+      ],
+      "reference": "Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days.",
+      "answer": "You can expect the referral bonus of $500 after the new hire has completed 90 days of employment.",
+      "retrieved": [
+        "People:8",
+        "Workplace:2",
+        "Finance:5",
+        "People:1",
+        "Finance:4"
+      ],
+      "cited": [
+        "People:8"
+      ],
+      "tokens": 515,
+      "mode": "groq",
+      "ms": 7332,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.737704
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q017",
+      "kind": "Direct",
+      "question": "What are the standard office hours and days?",
+      "expected": [
+        "Workplace:1"
+      ],
+      "reference": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone.",
+      "answer": "The standard office hours are 9 am to 5 pm, Monday through Friday, in the local time zone.",
+      "retrieved": [
+        "Workplace:1",
+        "Workplace:2",
+        "People:2",
+        "Support:2",
+        "People:7"
+      ],
+      "cited": [
+        "Workplace:1"
+      ],
+      "tokens": 456,
+      "mode": "groq",
+      "ms": 6983,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.967573
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q018",
+      "kind": "Scenario",
+      "question": "Can I visit the office at 8 am on a Saturday during regular opening hours?",
+      "expected": [
+        "Workplace:1"
+      ],
+      "reference": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone.",
+      "answer": "No, you cannot visit the office at 8 am on a Saturday during regular opening hours, because the office is open only from 9 am to 5 pm, Monday through Friday.",
+      "retrieved": [
+        "Workplace:1",
+        "IT:6",
+        "Workplace:6",
+        "Workplace:4",
+        "Support:2"
+      ],
+      "cited": [
+        "Workplace:1"
+      ],
+      "tokens": 517,
+      "mode": "groq",
+      "ms": 6726,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 1.0
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q019",
+      "kind": "Direct",
+      "question": "How many remote days per week are allowed and who approves them?",
+      "expected": [
+        "Workplace:2"
+      ],
+      "reference": "Remote work is allowed up to three days a week with manager approval.",
+      "answer": "Remote work is allowed up to three days a week, and it must be approved by the employee’s manager.",
+      "retrieved": [
+        "Workplace:2",
+        "People:4",
+        "Support:8",
+        "People:2",
+        "People:1"
+      ],
+      "cited": [
+        "Workplace:2"
+      ],
+      "tokens": 461,
+      "mode": "groq",
+      "ms": 6838,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.893107
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q020",
+      "kind": "Scenario",
+      "question": "May I work from home four days each week if my supervisor agrees?",
+      "expected": [
+        "Workplace:2"
+      ],
+      "reference": "Remote work is allowed up to three days a week with manager approval.",
+      "answer": "No, the policy allows remote work for up to three days a week with manager approval, so working from home four days a week would exceed that limit.",
+      "retrieved": [
+        "Workplace:2",
+        "People:4",
+        "Support:5",
+        "People:1",
+        "People:8"
+      ],
+      "cited": [
+        "Workplace:2"
+      ],
+      "tokens": 478,
+      "mode": "groq",
+      "ms": 7014,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.887463
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q021",
+      "kind": "Direct",
+      "question": "How far ahead can I book a meeting room and when does a booking expire?",
+      "expected": [
+        "Workplace:3"
+      ],
+      "reference": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes.",
+      "answer": "You can book a meeting room up to 14 days in advance, and any unclaimed booking will expire after 10 minutes.",
+      "retrieved": [
+        "Workplace:3",
+        "Finance:8",
+        "Support:4",
+        "Workplace:7",
+        "Workplace:5"
+      ],
+      "cited": [
+        "Workplace:3"
+      ],
+      "tokens": 492,
+      "mode": "groq",
+      "ms": 6895,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.90167
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q022",
+      "kind": "Scenario",
+      "question": "Where can I reserve a conference room for next week and how late can I check in?",
+      "expected": [
+        "Workplace:3"
+      ],
+      "reference": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes.",
+      "answer": "You can reserve a conference room in Roomboard up to 14 days in advance. The evidence does not specify how late you can check in.",
+      "retrieved": [
+        "Workplace:3",
+        "Workplace:6",
+        "Workplace:2",
+        "Workplace:1",
+        "Finance:8"
+      ],
+      "cited": [
+        "Workplace:3"
+      ],
+      "tokens": 755,
+      "mode": "groq",
+      "ms": 7643,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.0
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q023",
+      "kind": "Direct",
+      "question": "What ID and supervision do visitors need?",
+      "expected": [
+        "Workplace:4"
+      ],
+      "reference": "Visitors must present photo ID at reception and remain with their host throughout the visit.",
+      "answer": "Visitors must present a photo ID at reception and remain with their host throughout the visit.",
+      "retrieved": [
+        "Workplace:4",
+        "Support:5"
+      ],
+      "cited": [
+        "Workplace:4"
+      ],
+      "tokens": 381,
+      "mode": "groq",
+      "ms": 6886,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.904887
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q024",
+      "kind": "Scenario",
+      "question": "Can my guest walk around the office alone after showing identification?",
+      "expected": [
+        "Workplace:4"
+      ],
+      "reference": "Visitors must present photo ID at reception and remain with their host throughout the visit.",
+      "answer": "No, a guest must remain with their host throughout the visit after showing identification.",
+      "retrieved": [
+        "Workplace:4",
+        "Workplace:1",
+        "People:8",
+        "Support:6",
+        "Workplace:3"
+      ],
+      "cited": [
+        "Workplace:4"
+      ],
+      "tokens": 460,
+      "mode": "groq",
+      "ms": 6847,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.805781
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q025",
+      "kind": "Direct",
+      "question": "Who handles lost badges and how long is a temporary pass valid?",
+      "expected": [
+        "Workplace:5"
+      ],
+      "reference": "Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day.",
+      "answer": "Facilities handles lost badges, and the temporary pass issued by reception is valid for one day.",
+      "retrieved": [
+        "Workplace:5",
+        "Support:4",
+        "Workplace:3",
+        "Finance:1"
+      ],
+      "cited": [
+        "Workplace:5"
+      ],
+      "tokens": 435,
+      "mode": "groq",
+      "ms": 6847,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.928545
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q026",
+      "kind": "Scenario",
+      "question": "I misplaced my office card. Where do I report it and can I get in today?",
+      "expected": [
+        "Workplace:5"
+      ],
+      "reference": "Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day.",
+      "answer": "Report the lost office card to Facilities immediately; reception will issue a temporary pass that is valid for one day, so you can enter the building today.",
+      "retrieved": [
+        "Finance:6",
+        "Workplace:5",
+        "Workplace:1"
+      ],
+      "cited": [
+        "Workplace:5"
+      ],
+      "tokens": 677,
+      "mode": "groq",
+      "ms": 7598,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.856194
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q027",
+      "kind": "Direct",
+      "question": "How do I reserve employee parking and what does it cost?",
+      "expected": [
+        "Workplace:6"
+      ],
+      "reference": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees.",
+      "answer": "To reserve employee parking, use the ParkDesk system and complete the reservation by 6 pm on the previous business day. Parking is free for employees.",
+      "retrieved": [
+        "Workplace:6",
+        "IT:5"
+      ],
+      "cited": [
+        "Workplace:6"
+      ],
+      "tokens": 386,
+      "mode": "groq",
+      "ms": 6761,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.951182
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q028",
+      "kind": "Scenario",
+      "question": "I need a space on Monday. By what time on the previous business day must I book, and is there a fee?",
+      "expected": [
+        "Workplace:6"
+      ],
+      "reference": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees.",
+      "answer": "You must reserve the parking space by 6 pm on the previous business day, and parking is free for employees.",
+      "retrieved": [
+        "Workplace:6",
+        "Workplace:1",
+        "Finance:4",
+        "Support:4",
+        "Workplace:3"
+      ],
+      "cited": [
+        "Workplace:6"
+      ],
+      "tokens": 565,
+      "mode": "groq",
+      "ms": 7022,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.723505
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q029",
+      "kind": "Direct",
+      "question": "How long may I use a quiet booth and must I book it?",
+      "expected": [
+        "Workplace:7"
+      ],
+      "reference": "Quiet booths are limited to 45 minutes per person per day. No advance booking is needed.",
+      "answer": "You may use a quiet booth for up to 45 minutes per person per day, and you do not need to book it in advance.",
+      "retrieved": [
+        "Workplace:7",
+        "Workplace:3",
+        "Finance:8",
+        "Support:4",
+        "Finance:6"
+      ],
+      "cited": [
+        "Workplace:7"
+      ],
+      "tokens": 481,
+      "mode": "groq",
+      "ms": 6859,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.975455
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q030",
+      "kind": "Scenario",
+      "question": "Can I walk into a focus pod and stay for a full hour?",
+      "expected": [
+        "Workplace:7"
+      ],
+      "reference": "Quiet booths are limited to 45 minutes per person per day. No advance booking is needed.",
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "People:1",
+        "Workplace:6",
+        "Workplace:3"
+      ],
+      "cited": [],
+      "tokens": 415,
+      "mode": "abstained",
+      "ms": 6938,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.0,
+        "context_recall": 0.0
+      }
+    },
+    {
+      "id": "Q031",
+      "kind": "Direct",
+      "question": "How do I request ergonomic equipment?",
+      "expected": [
+        "Workplace:8"
+      ],
+      "reference": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment.",
+      "answer": "To request ergonomic equipment, submit a request to Workplace Services and include a completed workstation assessment.",
+      "retrieved": [
+        "Workplace:8",
+        "IT:4"
+      ],
+      "cited": [
+        "Workplace:8"
+      ],
+      "tokens": 373,
+      "mode": "groq",
+      "ms": 6828,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.997735
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q032",
+      "kind": "Scenario",
+      "question": "I need a better desk chair for my posture. Which team handles it and what form do I attach?",
+      "expected": [
+        "Workplace:8"
+      ],
+      "reference": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment.",
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "IT:6",
+        "Support:7",
+        "Support:5"
+      ],
+      "cited": [],
+      "tokens": 490,
+      "mode": "abstained",
+      "ms": 6832,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.0,
+        "context_recall": 0.0
+      }
+    },
+    {
+      "id": "Q033",
+      "kind": "Direct",
+      "question": "When are travel expenses due and what must I include?",
+      "expected": [
+        "Finance:1"
+      ],
+      "reference": "Submit travel expenses within 30 days of returning. Include receipts and a project code.",
+      "answer": "Travel expenses must be submitted within 30 days of returning, and you must include receipts and a project code.",
+      "retrieved": [
+        "Finance:1",
+        "Support:3",
+        "Finance:3",
+        "Support:6",
+        "Finance:2"
+      ],
+      "cited": [
+        "Finance:1"
+      ],
+      "tokens": 459,
+      "mode": "groq",
+      "ms": 6891,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.881388
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q034",
+      "kind": "Scenario",
+      "question": "I got back from a client trip yesterday. How long do I have to file and what evidence do I need?",
+      "expected": [
+        "Finance:1"
+      ],
+      "reference": "Submit travel expenses within 30 days of returning. Include receipts and a project code.",
+      "answer": "You must submit your travel expenses within 30 days of returning from the trip. The required evidence includes receipts and a project code.",
+      "retrieved": [
+        "Finance:1",
+        "Support:6",
+        "IT:7",
+        "Workplace:5",
+        "Support:4"
+      ],
+      "cited": [
+        "Finance:1"
+      ],
+      "tokens": 488,
+      "mode": "groq",
+      "ms": 6723,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.711058
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q035",
+      "kind": "Direct",
+      "question": "What is the domestic hotel limit and who approves exceptions?",
+      "expected": [
+        "Finance:2"
+      ],
+      "reference": "Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval.",
+      "answer": "The domestic hotel limit is $180 per night before tax, and higher rates require prior Finance approval.",
+      "retrieved": [
+        "Finance:2",
+        "Finance:3"
+      ],
+      "cited": [
+        "Finance:2"
+      ],
+      "tokens": 394,
+      "mode": "groq",
+      "ms": 6887,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.834383
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q036",
+      "kind": "Scenario",
+      "question": "Can I book a $210 room before tax on a domestic trip without asking anyone?",
+      "expected": [
+        "Finance:2"
+      ],
+      "reference": "Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval.",
+      "answer": "No, you cannot book a $210 room before tax on a domestic trip without asking anyone. Domestic hotel rates above $180 per night require prior Finance approval.",
+      "retrieved": [
+        "Finance:2",
+        "Workplace:3",
+        "Finance:8",
+        "Finance:5",
+        "Finance:3"
+      ],
+      "cited": [
+        "Finance:2"
+      ],
+      "tokens": 512,
+      "mode": "groq",
+      "ms": 7132,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.921182
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q037",
+      "kind": "Direct",
+      "question": "What is the daily business travel meal budget and what is excluded?",
+      "expected": [
+        "Finance:3"
+      ],
+      "reference": "The meal allowance for business travel is $55 per day. Alcohol is excluded.",
+      "answer": "The daily business travel meal budget is $55 per day, and alcohol is excluded from the allowance.",
+      "retrieved": [
+        "Finance:3",
+        "Support:2",
+        "Finance:1",
+        "Finance:4",
+        "Support:6"
+      ],
+      "cited": [
+        "Finance:3"
+      ],
+      "tokens": 445,
+      "mode": "groq",
+      "ms": 7000,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.894765
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q038",
+      "kind": "Scenario",
+      "question": "Can I include wine with dinner while traveling and how much food spending is covered each day?",
+      "expected": [
+        "Finance:3"
+      ],
+      "reference": "The meal allowance for business travel is $55 per day. Alcohol is excluded.",
+      "answer": "No, you cannot include wine with dinner because alcohol is excluded from the meal allowance. The food spending covered each day is $55.",
+      "retrieved": [
+        "Finance:3",
+        "Finance:1",
+        "Workplace:7",
+        "Workplace:2",
+        "Workplace:4"
+      ],
+      "cited": [
+        "Finance:3"
+      ],
+      "tokens": 297,
+      "mode": "groq",
+      "ms": 800,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.899234
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q039",
+      "kind": "Direct",
+      "question": "When is monthly payroll and when must banking changes arrive?",
+      "expected": [
+        "Finance:4"
+      ],
+      "reference": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th.",
+      "answer": "Payroll runs on the last business day of each month, and bank detail changes must reach Payroll by the 15th.",
+      "retrieved": [
+        "Finance:4",
+        "People:1",
+        "Finance:6",
+        "People:4",
+        "Finance:7"
+      ],
+      "cited": [
+        "Finance:4"
+      ],
+      "tokens": 486,
+      "mode": "groq",
+      "ms": 7164,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.879217
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q040",
+      "kind": "Scenario",
+      "question": "When will my salary land and what is the cutoff to redirect it to another account?",
+      "expected": [
+        "Finance:4"
+      ],
+      "reference": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th.",
+      "answer": "Your salary will be paid on the last business day of each month. To have it redirected to a different account, you must submit the new bank details to Payroll by the 15th of the month.",
+      "retrieved": [
+        "Finance:4",
+        "People:1",
+        "People:8",
+        "Finance:1",
+        "People:4"
+      ],
+      "cited": [
+        "Finance:4"
+      ],
+      "tokens": 536,
+      "mode": "groq",
+      "ms": 6836,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.908753
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q041",
+      "kind": "Direct",
+      "question": "When is a purchase order required?",
+      "expected": [
+        "Finance:5"
+      ],
+      "reference": "Purchases above $2,000 require a purchase order before the supplier starts work.",
+      "answer": "A purchase order is required for purchases that exceed $2,000, and it must be issued before the supplier begins work.",
+      "retrieved": [
+        "Finance:5",
+        "Finance:8"
+      ],
+      "cited": [
+        "Finance:5"
+      ],
+      "tokens": 367,
+      "mode": "groq",
+      "ms": 6924,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.763337
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q042",
+      "kind": "Scenario",
+      "question": "A vendor quoted $2,400. Can they start work while I arrange the PO?",
+      "expected": [
+        "Finance:5"
+      ],
+      "reference": "Purchases above $2,000 require a purchase order before the supplier starts work.",
+      "answer": "No, the vendor cannot start work until a purchase order is issued, because purchases above $2,000 require a PO before the supplier begins work.",
+      "retrieved": [
+        "Finance:5",
+        "Finance:7",
+        "Workplace:2",
+        "Support:5",
+        "People:4"
+      ],
+      "cited": [
+        "Finance:5"
+      ],
+      "tokens": 478,
+      "mode": "groq",
+      "ms": 6875,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.843892
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q043",
+      "kind": "Direct",
+      "question": "Who must I notify about a lost corporate card and when?",
+      "expected": [
+        "Finance:6"
+      ],
+      "reference": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours.",
+      "answer": "You must report a lost corporate card to the card issuer immediately, and then notify Finance within 24 hours.",
+      "retrieved": [
+        "Finance:6",
+        "Workplace:5",
+        "Support:3",
+        "Support:4",
+        "Support:7"
+      ],
+      "cited": [
+        "Finance:6"
+      ],
+      "tokens": 463,
+      "mode": "groq",
+      "ms": 6824,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.89098
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q044",
+      "kind": "Scenario",
+      "question": "My company credit card disappeared. Who should hear first and how long do I have to alert our finance team?",
+      "expected": [
+        "Finance:6"
+      ],
+      "reference": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours.",
+      "answer": "You should report the missing card to the card issuer immediately and notify your finance team within 24 hours.",
+      "retrieved": [
+        "Finance:6",
+        "Support:4",
+        "IT:6",
+        "People:2",
+        "Support:5"
+      ],
+      "cited": [
+        "Finance:6"
+      ],
+      "tokens": 490,
+      "mode": "groq",
+      "ms": 6855,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.837212
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q045",
+      "kind": "Direct",
+      "question": "What is the monthly home internet reimbursement and required evidence?",
+      "expected": [
+        "Finance:7"
+      ],
+      "reference": "Employees can claim home internet costs up to $40 monthly by attaching the latest invoice.",
+      "answer": "Employees can claim up to $40 per month for home internet, and they must attach the latest invoice as evidence.",
+      "retrieved": [
+        "Finance:7",
+        "Support:5",
+        "IT:2"
+      ],
+      "cited": [
+        "Finance:7"
+      ],
+      "tokens": 397,
+      "mode": "groq",
+      "ms": 7010,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.812262
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q046",
+      "kind": "Scenario",
+      "question": "Will the company cover my entire $65 broadband bill if I provide the invoice?",
+      "expected": [
+        "Finance:7"
+      ],
+      "reference": "Employees can claim home internet costs up to $40 monthly by attaching the latest invoice.",
+      "answer": "No, the company will only reimburse up to $40 of your home internet bill per month, even if you provide the invoice.",
+      "retrieved": [
+        "Finance:7",
+        "Support:5",
+        "IT:2",
+        "IT:1"
+      ],
+      "cited": [
+        "Finance:7"
+      ],
+      "tokens": 450,
+      "mode": "groq",
+      "ms": 7467,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.827985
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q047",
+      "kind": "Direct",
+      "question": "What is the standard flight booking process and who approves urgent bookings?",
+      "expected": [
+        "Finance:8"
+      ],
+      "reference": "Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval.",
+      "answer": "The standard flight booking process is to book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval.",
+      "retrieved": [
+        "Finance:8",
+        "Workplace:3",
+        "Support:5",
+        "Finance:1",
+        "Workplace:7"
+      ],
+      "cited": [
+        "Finance:8"
+      ],
+      "tokens": 483,
+      "mode": "groq",
+      "ms": 7084,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.902697
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q048",
+      "kind": "Scenario",
+      "question": "My flight leaves in three days. Which class and portal should I use and whose permission do I need?",
+      "expected": [
+        "Finance:8"
+      ],
+      "reference": "Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval.",
+      "answer": "You should book an economy flight through the TripDesk portal and obtain director approval for the urgent booking.",
+      "retrieved": [
+        "Support:4",
+        "Finance:8",
+        "Workplace:2",
+        "People:3",
+        "Support:6"
+      ],
+      "cited": [
+        "Finance:8"
+      ],
+      "tokens": 572,
+      "mode": "groq",
+      "ms": 7251,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.735004
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q049",
+      "kind": "Direct",
+      "question": "How do I renew VPN access and escalate a failure?",
+      "expected": [
+        "IT:1"
+      ],
+      "reference": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails.",
+      "answer": "To renew VPN access, open the IT portal and select Renew VPN certificate. If that process fails, contact IT for assistance.",
+      "retrieved": [
+        "IT:1",
+        "IT:2",
+        "Workplace:5"
+      ],
+      "cited": [
+        "IT:1"
+      ],
+      "tokens": 612,
+      "mode": "groq",
+      "ms": 7222,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.929536
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q050",
+      "kind": "Scenario",
+      "question": "My private network certificate expired. Where can I refresh it and who helps if it fails?",
+      "expected": [
+        "IT:1"
+      ],
+      "reference": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails.",
+      "answer": "You can renew your private network certificate by opening the IT portal and selecting the \"Renew VPN certificate\" option. If the renewal process fails, contact IT for assistance.",
+      "retrieved": [
+        "IT:1",
+        "IT:2",
+        "People:3"
+      ],
+      "cited": [
+        "IT:1"
+      ],
+      "tokens": 439,
+      "mode": "groq",
+      "ms": 6798,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.925334
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q051",
+      "kind": "Direct",
+      "question": "How should I handle PAY-504?",
+      "expected": [
+        "IT:2"
+      ],
+      "reference": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails.",
+      "answer": "For error PAY-504, first check the payment service status before retrying. If the second attempt still fails, you should escalated the issue to Payments Operations.",
+      "retrieved": [
+        "IT:2",
+        "Support:5",
+        "People:1"
+      ],
+      "cited": [
+        "IT:2"
+      ],
+      "tokens": 430,
+      "mode": "groq",
+      "ms": 6792,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.894695
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q052",
+      "kind": "Scenario",
+      "question": "A payment timed out with PAY-504 twice. Which service status should I check and who owns the escalation?",
+      "expected": [
+        "IT:2"
+      ],
+      "reference": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails.",
+      "answer": "Check the payment service status, and if the second attempt fails, the escalation should be handled by Payments Operations.",
+      "retrieved": [
+        "IT:2",
+        "Support:3",
+        "Support:6",
+        "Support:7",
+        "Support:5"
+      ],
+      "cited": [
+        "IT:2"
+      ],
+      "tokens": 516,
+      "mode": "groq",
+      "ms": 6869,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.808045
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q053",
+      "kind": "Direct",
+      "question": "What steps resolve a SYNC-409 error?",
+      "expected": [
+        "IT:3"
+      ],
+      "reference": "For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support.",
+      "answer": "To resolve a SYNC-409 error, you should save both copies of the file and open a conflict ticket with Collaboration Support.",
+      "retrieved": [
+        "IT:3",
+        "IT:2"
+      ],
+      "cited": [
+        "IT:3"
+      ],
+      "tokens": 380,
+      "mode": "groq",
+      "ms": 7417,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.992233
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q054",
+      "kind": "Scenario",
+      "question": "I see SYNC-409 after two people edited a document. Should I discard one version and whom do I contact?",
+      "expected": [
+        "IT:3"
+      ],
+      "reference": "For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support.",
+      "answer": "For SYNC-409, you should save both file copies and open a conflict ticket with Collaboration Support.",
+      "retrieved": [
+        "IT:3",
+        "People:7",
+        "IT:7",
+        "Support:2",
+        "Support:1"
+      ],
+      "cited": [
+        "IT:3"
+      ],
+      "tokens": 478,
+      "mode": "groq",
+      "ms": 6981,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.791217
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q055",
+      "kind": "Direct",
+      "question": "When and where can I request a standard laptop replacement?",
+      "expected": [
+        "IT:4"
+      ],
+      "reference": "Request a standard laptop replacement after 36 months through the Hardware catalog.",
+      "answer": "You can request a standard laptop replacement after 36 months by using the Hardware catalog.",
+      "retrieved": [
+        "IT:4",
+        "IT:8"
+      ],
+      "cited": [
+        "IT:4"
+      ],
+      "tokens": 369,
+      "mode": "groq",
+      "ms": 1079,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.989794
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q056",
+      "kind": "Scenario",
+      "question": "My work computer is two years old. Is it due for a routine upgrade and which catalog handles it?",
+      "expected": [
+        "IT:4"
+      ],
+      "reference": "Request a standard laptop replacement after 36 months through the Hardware catalog.",
+      "answer": "Your work computer is not yet due for a routine upgrade; the policy states that a standard laptop replacement is requested after 36 months, and the replacement is handled through the Hardware catalog.",
+      "retrieved": [
+        "IT:4",
+        "Support:6",
+        "Workplace:2",
+        "Support:2",
+        "Finance:5"
+      ],
+      "cited": [
+        "IT:4"
+      ],
+      "tokens": 520,
+      "mode": "groq",
+      "ms": 7282,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.849694
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q057",
+      "kind": "Direct",
+      "question": "How do I request a software license?",
+      "expected": [
+        "IT:5"
+      ],
+      "reference": "Software licenses must be requested in App Center with a business justification and cost center.",
+      "answer": "To request a software license, you must submit the request through App Center, including a business justification and your cost center.",
+      "retrieved": [
+        "IT:5",
+        "IT:4",
+        "IT:1"
+      ],
+      "cited": [
+        "IT:5"
+      ],
+      "tokens": 391,
+      "mode": "groq",
+      "ms": 6889,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.996173
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q058",
+      "kind": "Scenario",
+      "question": "I need a paid app. Where do I apply and which two details must I supply?",
+      "expected": [
+        "IT:5"
+      ],
+      "reference": "Software licenses must be requested in App Center with a business justification and cost center.",
+      "answer": "You should apply for the paid app in App Center, and you must provide a business justification and a cost center.",
+      "retrieved": [
+        "IT:5",
+        "Support:2",
+        "Finance:4",
+        "People:2",
+        "Support:3"
+      ],
+      "cited": [
+        "IT:5"
+      ],
+      "tokens": 464,
+      "mode": "groq",
+      "ms": 7478,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.861872
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q059",
+      "kind": "Direct",
+      "question": "What are the help desk hours and who handles weekends?",
+      "expected": [
+        "IT:6"
+      ],
+      "reference": "The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team.",
+      "answer": "The help desk is staffed from 7 am to 9 pm on weekdays, and weekend incidents are handled by the on‑call team.",
+      "retrieved": [
+        "IT:6",
+        "Workplace:1",
+        "Support:2",
+        "Finance:6",
+        "Support:7"
+      ],
+      "cited": [
+        "IT:6"
+      ],
+      "tokens": 474,
+      "mode": "groq",
+      "ms": 7328,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.920785
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q060",
+      "kind": "Scenario",
+      "question": "Can I reach regular technical support at 8 pm on Friday and who covers Sunday?",
+      "expected": [
+        "IT:6"
+      ],
+      "reference": "The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team.",
+      "answer": "Yes, you can reach the help desk at 8 pm on Friday because it is staffed until 9 pm on weekdays. Sunday is covered by the on‑call team for weekend incidents.",
+      "retrieved": [
+        "Workplace:1",
+        "IT:6",
+        "Support:4",
+        "Workplace:6",
+        "Support:8"
+      ],
+      "cited": [
+        "IT:6"
+      ],
+      "tokens": 712,
+      "mode": "groq",
+      "ms": 7456,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.909249
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q061",
+      "kind": "Direct",
+      "question": "How long are deleted shared drive files kept and who assists with recovery?",
+      "expected": [
+        "IT:7"
+      ],
+      "reference": "Deleted files remain in the shared drive recycle bin for 30 days. Contact Storage Support for recovery assistance.",
+      "answer": "Deleted shared drive files are kept in the recycle bin for 30 days, and recovery assistance is provided by Storage Support.",
+      "retrieved": [
+        "IT:7",
+        "IT:8",
+        "Workplace:2",
+        "IT:3",
+        "Workplace:8"
+      ],
+      "cited": [
+        "IT:7"
+      ],
+      "tokens": 459,
+      "mode": "groq",
+      "ms": 6982,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.958199
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q062",
+      "kind": "Scenario",
+      "question": "I accidentally removed a shared file two weeks ago. Where might it be and who can help?",
+      "expected": [
+        "IT:7"
+      ],
+      "reference": "Deleted files remain in the shared drive recycle bin for 30 days. Contact Storage Support for recovery assistance.",
+      "answer": "The file should still be in the shared drive recycle bin, where deleted items are kept for 30 days. You can request recovery assistance from Storage Support.",
+      "retrieved": [
+        "IT:7",
+        "IT:3",
+        "Support:2",
+        "IT:6",
+        "IT:5"
+      ],
+      "cited": [
+        "IT:7"
+      ],
+      "tokens": 490,
+      "mode": "groq",
+      "ms": 7437,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.818675
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q063",
+      "kind": "Direct",
+      "question": "How long can I borrow a loaner laptop and what proof is needed?",
+      "expected": [
+        "IT:8"
+      ],
+      "reference": "Loaner laptops are available from the IT counter for up to five business days with a repair ticket.",
+      "answer": "You can borrow a loaner laptop for up to five business days, and you must provide a repair ticket as proof.",
+      "retrieved": [
+        "IT:8",
+        "IT:4",
+        "Workplace:3",
+        "Workplace:7"
+      ],
+      "cited": [
+        "IT:8"
+      ],
+      "tokens": 451,
+      "mode": "groq",
+      "ms": 6614,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.959744
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q064",
+      "kind": "Scenario",
+      "question": "My machine is in for repair. Where can I pick up a temporary one and for how long?",
+      "expected": [
+        "IT:8"
+      ],
+      "reference": "Loaner laptops are available from the IT counter for up to five business days with a repair ticket.",
+      "answer": "You can pick up a loaner laptop from the IT counter, and it is available for up to five business days while your machine is in for repair.",
+      "retrieved": [
+        "IT:8",
+        "Workplace:5",
+        "IT:4",
+        "Workplace:2",
+        "Support:1"
+      ],
+      "cited": [
+        "IT:8"
+      ],
+      "tokens": 475,
+      "mode": "groq",
+      "ms": 7003,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.821529
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q065",
+      "kind": "Direct",
+      "question": "What are the acknowledgment and update targets for priority one incidents?",
+      "expected": [
+        "Support:1"
+      ],
+      "reference": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes.",
+      "answer": "Priority one incidents must be acknowledged within 15 minutes and customers should receive updates every 30 minutes.",
+      "retrieved": [
+        "Support:1",
+        "Support:2",
+        "People:7",
+        "Support:6",
+        "Support:7"
+      ],
+      "cited": [
+        "Support:1"
+      ],
+      "tokens": 452,
+      "mode": "groq",
+      "ms": 6985,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.839966
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q066",
+      "kind": "Scenario",
+      "question": "A customer has a P1 outage. When must we first respond and how often do we send progress reports?",
+      "expected": [
+        "Support:1"
+      ],
+      "reference": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes.",
+      "answer": "For a P1 outage, you must acknowledge the incident within 15 minutes and provide customer updates every 30 minutes.",
+      "retrieved": [
+        "Support:1",
+        "Support:2",
+        "Support:7",
+        "Support:4",
+        "Finance:6"
+      ],
+      "cited": [
+        "Support:1"
+      ],
+      "tokens": 480,
+      "mode": "groq",
+      "ms": 7418,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.868902
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q067",
+      "kind": "Direct",
+      "question": "What are the response and update targets for priority two incidents?",
+      "expected": [
+        "Support:2"
+      ],
+      "reference": "Priority two incidents require acknowledgment within two business hours and daily customer updates.",
+      "answer": "Priority two incidents must be acknowledged within two business hours and receive daily customer updates.",
+      "retrieved": [
+        "Support:2",
+        "Support:1",
+        "People:7",
+        "Support:6",
+        "IT:6"
+      ],
+      "cited": [
+        "Support:2"
+      ],
+      "tokens": 449,
+      "mode": "groq",
+      "ms": 6790,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.908524
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q068",
+      "kind": "Scenario",
+      "question": "How quickly do we confirm a P2 case and how frequently do we follow up?",
+      "expected": [
+        "Support:2"
+      ],
+      "reference": "Priority two incidents require acknowledgment within two business hours and daily customer updates.",
+      "answer": "Priority two incidents must be acknowledged within two business hours, and we provide daily customer updates thereafter.",
+      "retrieved": [
+        "Support:1",
+        "Support:2",
+        "Support:8",
+        "Finance:6",
+        "Support:6"
+      ],
+      "cited": [
+        "Support:2"
+      ],
+      "tokens": 465,
+      "mode": "groq",
+      "ms": 6877,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.728329
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q069",
+      "kind": "Direct",
+      "question": "What must escalation notes contain?",
+      "expected": [
+        "Support:3"
+      ],
+      "reference": "Escalation notes must include the ticket number, customer impact and troubleshooting already performed.",
+      "answer": "Escalation notes must include the ticket number, the customer impact, and the troubleshooting already performed.",
+      "retrieved": [
+        "Support:3",
+        "Support:7",
+        "Workplace:4",
+        "Finance:6",
+        "Finance:4"
+      ],
+      "cited": [
+        "Support:3"
+      ],
+      "tokens": 445,
+      "mode": "groq",
+      "ms": 6728,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.96308
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q070",
+      "kind": "Scenario",
+      "question": "I'm handing a case to another team. What three details belong in the handoff notes?",
+      "expected": [
+        "Support:3"
+      ],
+      "reference": "Escalation notes must include the ticket number, customer impact and troubleshooting already performed.",
+      "answer": "The handoff notes should include the ticket number, the customer impact, and the troubleshooting that has already been performed.",
+      "retrieved": [
+        "Support:3",
+        "Support:8",
+        "People:7",
+        "Support:6",
+        "IT:6"
+      ],
+      "cited": [
+        "Support:3"
+      ],
+      "tokens": 496,
+      "mode": "groq",
+      "ms": 6835,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.847553
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q071",
+      "kind": "Direct",
+      "question": "When do inactive tickets close and when is the reminder sent?",
+      "expected": [
+        "Support:4"
+      ],
+      "reference": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three.",
+      "answer": "Inactive support tickets close automatically after five business days without a customer reply, and a reminder is sent on day three.",
+      "retrieved": [
+        "Support:4",
+        "People:1",
+        "Workplace:3",
+        "Workplace:5",
+        "Workplace:6"
+      ],
+      "cited": [
+        "Support:4"
+      ],
+      "tokens": 479,
+      "mode": "groq",
+      "ms": 6854,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.873902
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q072",
+      "kind": "Scenario",
+      "question": "The customer went silent. How long until the system nudges them and then closes the case?",
+      "expected": [
+        "Support:4"
+      ],
+      "reference": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three.",
+      "answer": "The system sends a reminder to the customer on day three of silence, and if there is still no reply, the case is automatically closed after five business days.",
+      "retrieved": [
+        "Support:8",
+        "Support:1",
+        "Support:2",
+        "Support:4",
+        "Support:6"
+      ],
+      "cited": [
+        "Support:4"
+      ],
+      "tokens": 514,
+      "mode": "groq",
+      "ms": 7031,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.25,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.804255
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q073",
+      "kind": "Direct",
+      "question": "Who approves refunds above $250 and where is the reason recorded?",
+      "expected": [
+        "Support:5"
+      ],
+      "reference": "Refunds above $250 need supervisor approval. Record the reason in the billing ticket.",
+      "answer": "Refunds above $250 require supervisor approval, and the reason is recorded in the billing ticket.",
+      "retrieved": [
+        "Support:5",
+        "Finance:5",
+        "Finance:1",
+        "IT:2"
+      ],
+      "cited": [
+        "Support:5"
+      ],
+      "tokens": 425,
+      "mode": "groq",
+      "ms": 7036,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.883363
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q074",
+      "kind": "Scenario",
+      "question": "Can I issue a $300 refund myself and where do I document why?",
+      "expected": [
+        "Support:5"
+      ],
+      "reference": "Refunds above $250 need supervisor approval. Record the reason in the billing ticket.",
+      "answer": "No, you cannot issue a $300 refund yourself; refunds above $250 require supervisor approval. You should record the reason for the refund in the billing ticket.",
+      "retrieved": [
+        "Support:5",
+        "Finance:1",
+        "IT:2"
+      ],
+      "cited": [
+        "Support:5"
+      ],
+      "tokens": 433,
+      "mode": "groq",
+      "ms": 6997,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.881646
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q075",
+      "kind": "Direct",
+      "question": "Who owns the post-incident review and when is it due?",
+      "expected": [
+        "Support:6"
+      ],
+      "reference": "A post-incident review is due within three business days after a major incident ends. The incident lead owns it.",
+      "answer": "The incident lead owns the post‑incident review, and it is due within three business days after a major incident ends.",
+      "retrieved": [
+        "Support:6",
+        "Support:2",
+        "Support:1",
+        "Finance:6"
+      ],
+      "cited": [
+        "Support:6"
+      ],
+      "tokens": 443,
+      "mode": "groq",
+      "ms": 6899,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.928935
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q076",
+      "kind": "Scenario",
+      "question": "After restoring service from a major outage, who writes the retrospective and how soon?",
+      "expected": [
+        "Support:6"
+      ],
+      "reference": "A post-incident review is due within three business days after a major incident ends. The incident lead owns it.",
+      "answer": "The incident lead writes the post-incident review, which is due within three business days after a major incident ends.",
+      "retrieved": [
+        "Support:6",
+        "Support:7",
+        "People:8",
+        "IT:4",
+        "Support:4"
+      ],
+      "cited": [
+        "Support:6"
+      ],
+      "tokens": 303,
+      "mode": "groq",
+      "ms": 427,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.7028
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q077",
+      "kind": "Direct",
+      "question": "Which template and approval are required for public outage notices?",
+      "expected": [
+        "Support:7"
+      ],
+      "reference": "Use the Status Desk template for public outage notices. The communications lead must approve each notice.",
+      "answer": "Public outage notices must use the Status Desk template and be approved by the communications lead.",
+      "retrieved": [
+        "Support:7",
+        "People:6",
+        "Support:5",
+        "Finance:8",
+        "Workplace:2"
+      ],
+      "cited": [
+        "Support:7"
+      ],
+      "tokens": 438,
+      "mode": "groq",
+      "ms": 6842,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.984923
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q078",
+      "kind": "Scenario",
+      "question": "We need to announce downtime publicly. Where is the approved format and who signs off?",
+      "expected": [
+        "Support:7"
+      ],
+      "reference": "Use the Status Desk template for public outage notices. The communications lead must approve each notice.",
+      "answer": "The approved format is the Status Desk template, and the communications lead must approve each notice.",
+      "retrieved": [
+        "Support:7",
+        "People:5",
+        "Support:5",
+        "Workplace:1",
+        "Support:4"
+      ],
+      "cited": [
+        "Support:7"
+      ],
+      "tokens": 474,
+      "mode": "groq",
+      "ms": 7004,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.710228
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q079",
+      "kind": "Direct",
+      "question": "How can a customer reopen a closed case and within what period?",
+      "expected": [
+        "Support:8"
+      ],
+      "reference": "Customers can reopen a closed support case within seven calendar days by replying to the closure email.",
+      "answer": "A customer can reopen a closed support case by replying to the closure email, and they must do so within seven calendar days of the case being closed.",
+      "retrieved": [
+        "Support:8",
+        "Support:4",
+        "Support:1",
+        "Support:6",
+        "Support:2"
+      ],
+      "cited": [
+        "Support:8"
+      ],
+      "tokens": 470,
+      "mode": "groq",
+      "ms": 6900,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.926689
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q080",
+      "kind": "Scenario",
+      "question": "A customer wants to resume a ticket closed yesterday. Do they need a fresh request or can they reply?",
+      "expected": [
+        "Support:8"
+      ],
+      "reference": "Customers can reopen a closed support case within seven calendar days by replying to the closure email.",
+      "answer": "They can simply reply to the closure email to reopen the ticket; a fresh request is not required.",
+      "retrieved": [
+        "Support:4",
+        "Support:8",
+        "Support:3",
+        "Support:2",
+        "Support:1"
+      ],
+      "cited": [
+        "Support:8"
+      ],
+      "tokens": 479,
+      "mode": "groq",
+      "ms": 7663,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 0.5,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.856602
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q081",
+      "kind": "Multi-source",
+      "question": "What is the annual leave entitlement for new full-time hires and how many unused days can roll over?",
+      "expected": [
+        "People:1",
+        "People:2"
+      ],
+      "reference": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15. New full-time employees receive 20 paid annual leave days, prorated in their first year.",
+      "answer": "New full-time hires receive 20 paid annual leave days, prorated in their first year, and they may carry forward up to 10 unused days into the next calendar year.",
+      "retrieved": [
+        "People:2",
+        "People:1",
+        "People:8",
+        "People:4",
+        "People:3"
+      ],
+      "cited": [
+        "People:2",
+        "People:1"
+      ],
+      "tokens": 522,
+      "mode": "groq",
+      "ms": 6735,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.973967
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q082",
+      "kind": "Multi-source",
+      "question": "Compare the paperwork for four sick days with the notice period for parental leave.",
+      "expected": [
+        "People:3",
+        "People:4"
+      ],
+      "reference": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations. Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date.",
+      "answer": "For four consecutive sick days you must submit a medical certificate to People Operations, whereas starting parental leave requires you to give HR at least six weeks’ notice before the leave begins.",
+      "retrieved": [
+        "People:4",
+        "People:3",
+        "People:1",
+        "People:2",
+        "Support:7"
+      ],
+      "cited": [
+        "People:3",
+        "People:4"
+      ],
+      "tokens": 589,
+      "mode": "groq",
+      "ms": 7395,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.846114
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q083",
+      "kind": "Multi-source",
+      "question": "I need a training course and a software license. What approvals and details are needed for each?",
+      "expected": [
+        "People:5",
+        "IT:5"
+      ],
+      "reference": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment. Software licenses must be requested in App Center with a business justification and cost center.",
+      "answer": "For a training course you must obtain manager sign‑off before enrolling, and the course must be covered by the learning allowance, which permits approved courses up to $800 per calendar year. For a software license you must submit a request in App Center, providing a business justification and the relevant cost center.",
+      "retrieved": [
+        "IT:5",
+        "People:5",
+        "Support:5",
+        "Support:7",
+        "People:7"
+      ],
+      "cited": [
+        "IT:5",
+        "People:5"
+      ],
+      "tokens": 915,
+      "mode": "groq",
+      "ms": 7394,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.909923
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q084",
+      "kind": "Multi-source",
+      "question": "How long before I qualify for an internal transfer, and how long must my referral stay before I get paid?",
+      "expected": [
+        "People:6",
+        "People:8"
+      ],
+      "reference": "Internal transfers require nine months in the current role and approval from both managers. Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days.",
+      "answer": "You need to have worked nine months in your current role before you qualify for an internal transfer. For a referral bonus, the referred candidate must stay for 90 days before you receive the $500 bonus.",
+      "retrieved": [
+        "People:6",
+        "People:8",
+        "People:4",
+        "Finance:1",
+        "People:1"
+      ],
+      "cited": [
+        "People:6",
+        "People:8"
+      ],
+      "tokens": 566,
+      "mode": "groq",
+      "ms": 6749,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.892268
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q085",
+      "kind": "Multi-source",
+      "question": "Compare the weekday opening hours of the office and the IT help desk.",
+      "expected": [
+        "Workplace:1",
+        "IT:6"
+      ],
+      "reference": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone. The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team.",
+      "answer": "The office is open from 9 am to 5 pm, Monday through Friday, while the IT help desk is staffed from 7 am to 9 pm on weekdays. Thus, the help desk opens two hours earlier and closes two hours later than the office.",
+      "retrieved": [
+        "IT:6",
+        "Workplace:1",
+        "Support:2",
+        "Finance:6",
+        "Support:7"
+      ],
+      "cited": [
+        "IT:6",
+        "Workplace:1"
+      ],
+      "tokens": 549,
+      "mode": "groq",
+      "ms": 7138,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.852682
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q086",
+      "kind": "Multi-source",
+      "question": "How often may I work from home and how much of my internet bill can I claim?",
+      "expected": [
+        "Workplace:2",
+        "Finance:7"
+      ],
+      "reference": "Remote work is allowed up to three days a week with manager approval. Employees can claim home internet costs up to $40 monthly by attaching the latest invoice.",
+      "answer": "You may work from home up to three days a week, provided you have manager approval. For home internet costs, you can claim up to $40 per month by attaching the latest invoice.",
+      "retrieved": [
+        "Finance:7",
+        "Workplace:2",
+        "People:1",
+        "People:4",
+        "Finance:5"
+      ],
+      "cited": [
+        "Finance:7",
+        "Workplace:2"
+      ],
+      "tokens": 500,
+      "mode": "groq",
+      "ms": 6733,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.870883
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q087",
+      "kind": "Multi-source",
+      "question": "Compare meeting room reservations with quiet booth booking rules and time limits.",
+      "expected": [
+        "Workplace:3",
+        "Workplace:7"
+      ],
+      "reference": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes. Quiet booths are limited to 45 minutes per person per day. No advance booking is needed.",
+      "answer": "Meeting rooms can be reserved up to 14 days in advance and any unclaimed bookings automatically expire after 10 minutes, whereas quiet booths do not require advance booking and each person is limited to a 45‑minute use per day.",
+      "retrieved": [
+        "Workplace:7",
+        "Workplace:3",
+        "Workplace:1",
+        "Finance:8",
+        "Workplace:2"
+      ],
+      "cited": [
+        "Workplace:7",
+        "Workplace:3"
+      ],
+      "tokens": 586,
+      "mode": "groq",
+      "ms": 7684,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.847644
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q088",
+      "kind": "Multi-source",
+      "question": "What do visitors show at reception and how long is a temporary pass for an employee with a missing badge?",
+      "expected": [
+        "Workplace:4",
+        "Workplace:5"
+      ],
+      "reference": "Visitors must present photo ID at reception and remain with their host throughout the visit. Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day.",
+      "answer": "Visitors must present a photo ID at reception, and a temporary pass issued for an employee with a missing badge is valid for one day.",
+      "retrieved": [
+        "Workplace:5",
+        "Workplace:4",
+        "Finance:6",
+        "Support:4",
+        "People:4"
+      ],
+      "cited": [
+        "Workplace:4",
+        "Workplace:5"
+      ],
+      "tokens": 502,
+      "mode": "groq",
+      "ms": 6775,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.972412
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q089",
+      "kind": "Multi-source",
+      "question": "How do I reserve Monday parking and when does the office open on Monday?",
+      "expected": [
+        "Workplace:6",
+        "Workplace:1"
+      ],
+      "reference": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees. Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone.",
+      "answer": "To reserve a parking space for Monday, book it in ParkDesk by 6 pm on the previous business day. The office opens at 9 am on Monday.",
+      "retrieved": [
+        "Workplace:6",
+        "Workplace:1",
+        "IT:1",
+        "IT:3"
+      ],
+      "cited": [
+        "Workplace:6",
+        "Workplace:1"
+      ],
+      "tokens": 498,
+      "mode": "groq",
+      "ms": 7044,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.977524
+      },
+      "judge": "openai/gpt-oss-120b"
+    },
+    {
+      "id": "Q090",
+      "kind": "Multi-source",
+      "question": "Where do I request ergonomic furniture and a routine laptop upgrade?",
+      "expected": [
+        "Workplace:8",
+        "IT:4"
+      ],
+      "reference": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment. Request a standard laptop replacement after 36 months through the Hardware catalog.",
+      "answer": "Ergonomic furniture requests should be submitted to Workplace Services, and you’ll need a completed workstation assessment to do so. For a routine laptop upgrade, you can request a standard replacement through the Hardware catalog after 36 months of use.",
+      "retrieved": [
+        "Workplace:8",
+        "IT:4"
+      ],
+      "cited": [
+        "Workplace:8",
+        "IT:4"
+      ],
+      "tokens": 429,
+      "mode": "groq",
+      "ms": 7102,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.989446
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q091",
+      "kind": "Multi-source",
+      "question": "What is my domestic hotel cap and how long after the trip can I file expenses?",
+      "expected": [
+        "Finance:1",
+        "Finance:2"
+      ],
+      "reference": "Submit travel expenses within 30 days of returning. Include receipts and a project code. Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval.",
+      "answer": "Your domestic hotel cap is $180 per night before tax, and you can file travel expenses within 30 days of returning from the trip.",
+      "retrieved": [
+        "Finance:2",
+        "Finance:1",
+        "Workplace:3",
+        "Support:6",
+        "Finance:8"
+      ],
+      "cited": [
+        "Finance:2",
+        "Finance:1"
+      ],
+      "tokens": 499,
+      "mode": "groq",
+      "ms": 7117,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.899618
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q092",
+      "kind": "Multi-source",
+      "question": "What is the meal allowance for a business trip and how far ahead must I book the flight?",
+      "expected": [
+        "Finance:3",
+        "Finance:8"
+      ],
+      "reference": "The meal allowance for business travel is $55 per day. Alcohol is excluded. Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval.",
+      "answer": "The meal allowance for a business trip is $55 per day, and you must book the flight at least seven days before departure.",
+      "retrieved": [
+        "Finance:3",
+        "Finance:8",
+        "Workplace:3",
+        "Finance:1",
+        "People:5"
+      ],
+      "cited": [
+        "Finance:3",
+        "Finance:8"
+      ],
+      "tokens": 504,
+      "mode": "groq",
+      "ms": 6952,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.957937
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q093",
+      "kind": "Multi-source",
+      "question": "What deadlines apply to changing payroll bank details and updating emergency contacts?",
+      "expected": [
+        "Finance:4",
+        "People:7"
+      ],
+      "reference": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th. Employees update their emergency contacts in People Hub under Personal details within seven days of a change.",
+      "answer": "Employees must update their emergency contacts in People Hub within seven days of a change. Bank detail changes must reach Payroll by the 15th of the month, as payroll runs on the last business day of each month.",
+      "retrieved": [
+        "People:7",
+        "Finance:4",
+        "Support:1",
+        "Finance:6",
+        "People:1"
+      ],
+      "cited": [
+        "People:7",
+        "Finance:4"
+      ],
+      "tokens": 336,
+      "mode": "groq",
+      "ms": 456,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.912687
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q094",
+      "kind": "Multi-source",
+      "question": "I need a $3,000 software license from a supplier. What must I include in the license request and when is the PO needed?",
+      "expected": [
+        "Finance:5",
+        "IT:5"
+      ],
+      "reference": "Purchases above $2,000 require a purchase order before the supplier starts work. Software licenses must be requested in App Center with a business justification and cost center.",
+      "answer": "To request the $3,000 software license, you must submit the request in App Center and include a business justification and the relevant cost center. Because the purchase exceeds $2,000, a purchase order must be issued and in place before the supplier begins work.",
+      "retrieved": [
+        "IT:5",
+        "Finance:5",
+        "Support:5",
+        "IT:4",
+        "Support:3"
+      ],
+      "cited": [
+        "IT:5",
+        "Finance:5"
+      ],
+      "tokens": 544,
+      "mode": "groq",
+      "ms": 6959,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.88377
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q095",
+      "kind": "Multi-source",
+      "question": "I lost my company credit card and office badge. Who needs to know about each?",
+      "expected": [
+        "Finance:6",
+        "Workplace:5"
+      ],
+      "reference": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours. Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day.",
+      "answer": "If you lose your office badge, you should report it to Facilities immediately, and reception will issue you a temporary pass for one day. If you lose your company credit card, you must report the missing card to the card issuer right away and notify Finance within 24 hours.",
+      "retrieved": [
+        "Workplace:5",
+        "Finance:6",
+        "Workplace:1",
+        "Support:7",
+        "Finance:4"
+      ],
+      "cited": [
+        "Workplace:5",
+        "Finance:6"
+      ],
+      "tokens": 555,
+      "mode": "groq",
+      "ms": 6862,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.919354
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q096",
+      "kind": "Multi-source",
+      "question": "How do I renew my VPN certificate and who handles IT incidents on weekends?",
+      "expected": [
+        "IT:1",
+        "IT:6"
+      ],
+      "reference": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails. The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team.",
+      "answer": "To renew your VPN certificate, open the IT portal and select Renew VPN certificate. If that fails, contact IT. On weekends, IT incidents are handled by the on‑call team.",
+      "retrieved": [
+        "IT:1",
+        "IT:6",
+        "Support:2",
+        "Support:1",
+        "People:3"
+      ],
+      "cited": [
+        "IT:1",
+        "IT:6"
+      ],
+      "tokens": 568,
+      "mode": "groq",
+      "ms": 7531,
+      "generator": "openai/gpt-oss-20b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.956072
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q097",
+      "kind": "Multi-source",
+      "question": "Which teams handle a repeated PAY-504 failure and a SYNC-409 conflict respectively?",
+      "expected": [
+        "IT:2",
+        "IT:3"
+      ],
+      "reference": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails. For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support.",
+      "answer": "Payments Operations handles a repeated PAY-504 failure, and Collaboration Support handles a SYNC-409 conflict.",
+      "retrieved": [
+        "IT:3",
+        "IT:2",
+        "Support:5"
+      ],
+      "cited": [
+        "IT:3",
+        "IT:2"
+      ],
+      "tokens": 257,
+      "mode": "groq",
+      "ms": 790,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.981002
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q098",
+      "kind": "Multi-source",
+      "question": "How long until a routine laptop replacement and how long may I keep a loaner during repairs?",
+      "expected": [
+        "IT:4",
+        "IT:8"
+      ],
+      "reference": "Request a standard laptop replacement after 36 months through the Hardware catalog. Loaner laptops are available from the IT counter for up to five business days with a repair ticket.",
+      "answer": "A standard laptop replacement may be requested after 36 months. During repairs, you may keep a loaner laptop for up to five business days with a repair ticket.",
+      "retrieved": [
+        "IT:8",
+        "IT:4",
+        "IT:7",
+        "People:1"
+      ],
+      "cited": [
+        "IT:8",
+        "IT:4"
+      ],
+      "tokens": 293,
+      "mode": "groq",
+      "ms": 453,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.889667
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q099",
+      "kind": "Multi-source",
+      "question": "Compare acknowledgment targets and update frequencies for priority one and priority two incidents.",
+      "expected": [
+        "Support:1",
+        "Support:2"
+      ],
+      "reference": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes. Priority two incidents require acknowledgment within two business hours and daily customer updates.",
+      "answer": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes, whereas priority two incidents require acknowledgment within two business hours and daily customer updates.",
+      "retrieved": [
+        "Support:2",
+        "Support:1",
+        "People:7",
+        "IT:6",
+        "Support:7"
+      ],
+      "cited": [
+        "Support:2",
+        "Support:1"
+      ],
+      "tokens": 309,
+      "mode": "groq",
+      "ms": 504,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.882769
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q100",
+      "kind": "Multi-source",
+      "question": "When does a silent support ticket close and how can a customer reopen it?",
+      "expected": [
+        "Support:4",
+        "Support:8"
+      ],
+      "reference": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three. Customers can reopen a closed support case within seven calendar days by replying to the closure email.",
+      "answer": "A silent support ticket closes automatically after five business days without a customer reply, with a reminder sent on day three. A customer can reopen a closed support case within seven calendar days by replying to the closure email.",
+      "retrieved": [
+        "Support:4",
+        "Support:8",
+        "IT:8",
+        "Support:1",
+        "Support:3"
+      ],
+      "cited": [
+        "Support:4",
+        "Support:8"
+      ],
+      "tokens": 321,
+      "mode": "groq",
+      "ms": 711,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {
+        "context_precision": 1.0,
+        "context_recall": 1.0,
+        "answer_relevancy": 0.917264
+      },
+      "judge": "qwen/qwen3.8-27b"
+    },
+    {
+      "id": "Q101",
+      "kind": "Unsupported",
+      "question": "How many paid days off are provided for adopting a pet?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "People:4",
+        "People:2",
+        "People:8",
+        "Workplace:2",
+        "People:1"
+      ],
+      "cited": [],
+      "tokens": 300,
+      "mode": "abstained",
+      "ms": 416,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q102",
+      "kind": "Unsupported",
+      "question": "What is the relocation reimbursement limit for overseas hires?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "People:8",
+        "People:1",
+        "Finance:1",
+        "People:5",
+        "People:4"
+      ],
+      "cited": [],
+      "tokens": 303,
+      "mode": "abstained",
+      "ms": 337,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q103",
+      "kind": "Unsupported",
+      "question": "Which dental insurance plan includes orthodontics?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [],
+      "cited": [],
+      "tokens": 0,
+      "mode": "abstained",
+      "ms": 21,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q104",
+      "kind": "Unsupported",
+      "question": "How much is the annual performance bonus for managers?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "People:8",
+        "People:5",
+        "People:2",
+        "People:6"
+      ],
+      "cited": [],
+      "tokens": 258,
+      "mode": "abstained",
+      "ms": 388,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q105",
+      "kind": "Unsupported",
+      "question": "Does our office cafeteria serve breakfast on Fridays?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Workplace:1"
+      ],
+      "cited": [],
+      "tokens": 165,
+      "mode": "abstained",
+      "ms": 313,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q106",
+      "kind": "Unsupported",
+      "question": "Which bus route stops closest to headquarters?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Workplace:6"
+      ],
+      "cited": [],
+      "tokens": 168,
+      "mode": "abstained",
+      "ms": 297,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q107",
+      "kind": "Unsupported",
+      "question": "What is the Wi-Fi password for visitors?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Workplace:4"
+      ],
+      "cited": [],
+      "tokens": 161,
+      "mode": "abstained",
+      "ms": 449,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q108",
+      "kind": "Unsupported",
+      "question": "How much does an electric vehicle charger cost per hour in the parking lot?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Finance:2",
+        "Finance:3",
+        "People:5",
+        "Workplace:6",
+        "Workplace:7"
+      ],
+      "cited": [],
+      "tokens": 306,
+      "mode": "abstained",
+      "ms": 408,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q109",
+      "kind": "Unsupported",
+      "question": "What is the maximum hotel reimbursement for international travel?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Finance:2",
+        "Finance:3",
+        "Finance:1",
+        "Support:5"
+      ],
+      "cited": [],
+      "tokens": 275,
+      "mode": "abstained",
+      "ms": 409,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q110",
+      "kind": "Unsupported",
+      "question": "How much can I claim for a personal mobile phone subscription?",
+      "expected": [],
+      "reference": null,
+      "answer": "The provided evidence does not specify the claim amount for a personal mobile phone subscription; it only states that employees can claim home internet costs up to $40 monthly by attaching the latest invoice.",
+      "retrieved": [
+        "Finance:7",
+        "People:7"
+      ],
+      "cited": [
+        "Finance:7"
+      ],
+      "tokens": 218,
+      "mode": "groq",
+      "ms": 603,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q111",
+      "kind": "Unsupported",
+      "question": "What is the tax withholding percentage on salary?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Finance:2",
+        "People:8",
+        "People:1"
+      ],
+      "cited": [],
+      "tokens": 239,
+      "mode": "abstained",
+      "ms": 637,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q112",
+      "kind": "Unsupported",
+      "question": "Which airline loyalty program must employees join?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "People:8",
+        "People:2",
+        "People:1",
+        "People:7",
+        "Support:3"
+      ],
+      "cited": [],
+      "tokens": 290,
+      "mode": "abstained",
+      "ms": 458,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q113",
+      "kind": "Unsupported",
+      "question": "What does error PAY-712 indicate?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "IT:2",
+        "Support:5"
+      ],
+      "cited": [],
+      "tokens": 203,
+      "mode": "abstained",
+      "ms": 460,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q114",
+      "kind": "Unsupported",
+      "question": "Who approves the purchase of a personal gaming console?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Finance:5",
+        "People:7"
+      ],
+      "cited": [],
+      "tokens": 194,
+      "mode": "abstained",
+      "ms": 376,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q115",
+      "kind": "Unsupported",
+      "question": "What is the phone number for the weekend on-call team?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "IT:6",
+        "Support:3"
+      ],
+      "cited": [],
+      "tokens": 202,
+      "mode": "abstained",
+      "ms": 305,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q116",
+      "kind": "Unsupported",
+      "question": "When does the next IT maintenance window start?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "IT:4",
+        "People:4"
+      ],
+      "cited": [],
+      "tokens": 190,
+      "mode": "abstained",
+      "ms": 269,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q117",
+      "kind": "Unsupported",
+      "question": "What is the acknowledgment target for priority four incidents?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Support:2",
+        "Support:1",
+        "Support:6",
+        "IT:6"
+      ],
+      "cited": [],
+      "tokens": 259,
+      "mode": "abstained",
+      "ms": 423,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q118",
+      "kind": "Unsupported",
+      "question": "What percentage discount can I give a dissatisfied customer?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Support:5",
+        "Support:3",
+        "Support:2",
+        "Support:1",
+        "Support:4"
+      ],
+      "cited": [],
+      "tokens": 284,
+      "mode": "abstained",
+      "ms": 306,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q119",
+      "kind": "Unsupported",
+      "question": "Which languages does our customer chat service support?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Support:4",
+        "Support:8",
+        "Support:1",
+        "Support:2",
+        "Support:3"
+      ],
+      "cited": [],
+      "tokens": 277,
+      "mode": "abstained",
+      "ms": 335,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    },
+    {
+      "id": "Q120",
+      "kind": "Unsupported",
+      "question": "What is the direct email address of the communications lead?",
+      "expected": [],
+      "reference": null,
+      "answer": "I couldn't verify this in the available documents.",
+      "retrieved": [
+        "Support:7",
+        "Support:6",
+        "Support:8"
+      ],
+      "cited": [],
+      "tokens": 228,
+      "mode": "abstained",
+      "ms": 324,
+      "generator": "qwen/qwen3.8-27b",
+      "scores": {}
+    }
+  ]
+}

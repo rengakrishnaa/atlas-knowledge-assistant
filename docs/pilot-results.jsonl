@@ -1,0 +1,4 @@
+{"mode": "bm25", "answerable": 12, "unknown": 3, "hit_at_1": 10, "hit_at_5": 10, "mrr": 0.833, "empty_on_unknown": 3, "median_ms": 0.93}
+{"mode": "dense", "answerable": 12, "unknown": 3, "hit_at_1": 11, "hit_at_5": 12, "mrr": 0.958, "empty_on_unknown": 3, "median_ms": 7.36}
+{"mode": "hybrid", "answerable": 12, "unknown": 3, "hit_at_1": 11, "hit_at_5": 12, "mrr": 0.958, "empty_on_unknown": 3, "median_ms": 7.1}
+{"mode": "rerank", "answerable": 12, "unknown": 3, "hit_at_1": 12, "hit_at_5": 12, "mrr": 1.0, "empty_on_unknown": 3, "median_ms": 16.52}

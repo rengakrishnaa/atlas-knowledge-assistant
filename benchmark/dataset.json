@@ -1,0 +1,1106 @@
+{
+  "sources": {
+    "People:1": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15.",
+    "People:2": "New full-time employees receive 20 paid annual leave days, prorated in their first year.",
+    "People:3": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations.",
+    "People:4": "Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date.",
+    "People:5": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment.",
+    "People:6": "Internal transfers require nine months in the current role and approval from both managers.",
+    "People:7": "Employees update their emergency contacts in People Hub under Personal details within seven days of a change.",
+    "People:8": "Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days.",
+    "Workplace:1": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone.",
+    "Workplace:2": "Remote work is allowed up to three days a week with manager approval.",
+    "Workplace:3": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes.",
+    "Workplace:4": "Visitors must present photo ID at reception and remain with their host throughout the visit.",
+    "Workplace:5": "Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day.",
+    "Workplace:6": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees.",
+    "Workplace:7": "Quiet booths are limited to 45 minutes per person per day. No advance booking is needed.",
+    "Workplace:8": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment.",
+    "Finance:1": "Submit travel expenses within 30 days of returning. Include receipts and a project code.",
+    "Finance:2": "Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval.",
+    "Finance:3": "The meal allowance for business travel is $55 per day. Alcohol is excluded.",
+    "Finance:4": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th.",
+    "Finance:5": "Purchases above $2,000 require a purchase order before the supplier starts work.",
+    "Finance:6": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours.",
+    "Finance:7": "Employees can claim home internet costs up to $40 monthly by attaching the latest invoice.",
+    "Finance:8": "Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval.",
+    "IT:1": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails.",
+    "IT:2": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails.",
+    "IT:3": "For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support.",
+    "IT:4": "Request a standard laptop replacement after 36 months through the Hardware catalog.",
+    "IT:5": "Software licenses must be requested in App Center with a business justification and cost center.",
+    "IT:6": "The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team.",
+    "IT:7": "Deleted files remain in the shared drive recycle bin for 30 days. Contact Storage Support for recovery assistance.",
+    "IT:8": "Loaner laptops are available from the IT counter for up to five business days with a repair ticket.",
+    "Support:1": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes.",
+    "Support:2": "Priority two incidents require acknowledgment within two business hours and daily customer updates.",
+    "Support:3": "Escalation notes must include the ticket number, customer impact and troubleshooting already performed.",
+    "Support:4": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three.",
+    "Support:5": "Refunds above $250 need supervisor approval. Record the reason in the billing ticket.",
+    "Support:6": "A post-incident review is due within three business days after a major incident ends. The incident lead owns it.",
+    "Support:7": "Use the Status Desk template for public outage notices. The communications lead must approve each notice.",
+    "Support:8": "Customers can reopen a closed support case within seven calendar days by replying to the closure email."
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "kind": "Direct",
+      "question": "How many unused leave days can I carry forward and when must I submit the balance?",
+      "expected": [
+        "People:1"
+      ],
+      "reference": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15."
+    },
+    {
+      "id": "Q002",
+      "kind": "Scenario",
+      "question": "I have 14 vacation days left. How many can I roll over and when is the cutoff?",
+      "expected": [
+        "People:1"
+      ],
+      "reference": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15."
+    },
+    {
+      "id": "Q003",
+      "kind": "Direct",
+      "question": "What is the annual leave allowance for new full-time employees?",
+      "expected": [
+        "People:2"
+      ],
+      "reference": "New full-time employees receive 20 paid annual leave days, prorated in their first year."
+    },
+    {
+      "id": "Q004",
+      "kind": "Scenario",
+      "question": "If I join full time halfway through the year, do I get all 20 vacation days?",
+      "expected": [
+        "People:2"
+      ],
+      "reference": "New full-time employees receive 20 paid annual leave days, prorated in their first year."
+    },
+    {
+      "id": "Q005",
+      "kind": "Direct",
+      "question": "When does sick leave require a medical certificate and who receives it?",
+      "expected": [
+        "People:3"
+      ],
+      "reference": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations."
+    },
+    {
+      "id": "Q006",
+      "kind": "Scenario",
+      "question": "I was out ill for four straight workdays. What paperwork do I owe and to whom?",
+      "expected": [
+        "People:3"
+      ],
+      "reference": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations."
+    },
+    {
+      "id": "Q007",
+      "kind": "Direct",
+      "question": "How long is paid parental leave and what notice is required?",
+      "expected": [
+        "People:4"
+      ],
+      "reference": "Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date."
+    },
+    {
+      "id": "Q008",
+      "kind": "Scenario",
+      "question": "We're expecting a baby. When do I tell HR and how much paid time off can I take?",
+      "expected": [
+        "People:4"
+      ],
+      "reference": "Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date."
+    },
+    {
+      "id": "Q009",
+      "kind": "Direct",
+      "question": "What is the learning allowance and who approves it?",
+      "expected": [
+        "People:5"
+      ],
+      "reference": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment."
+    },
+    {
+      "id": "Q010",
+      "kind": "Scenario",
+      "question": "Can I enroll in a $900 course first and get it fully reimbursed later?",
+      "expected": [
+        "People:5"
+      ],
+      "reference": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment."
+    },
+    {
+      "id": "Q011",
+      "kind": "Direct",
+      "question": "What are the requirements for an internal transfer?",
+      "expected": [
+        "People:6"
+      ],
+      "reference": "Internal transfers require nine months in the current role and approval from both managers."
+    },
+    {
+      "id": "Q012",
+      "kind": "Scenario",
+      "question": "I've spent eight months on this team. Can I switch teams yet, and whose permission will I need?",
+      "expected": [
+        "People:6"
+      ],
+      "reference": "Internal transfers require nine months in the current role and approval from both managers."
+    },
+    {
+      "id": "Q013",
+      "kind": "Direct",
+      "question": "Where and when do employees update emergency contacts?",
+      "expected": [
+        "People:7"
+      ],
+      "reference": "Employees update their emergency contacts in People Hub under Personal details within seven days of a change."
+    },
+    {
+      "id": "Q014",
+      "kind": "Scenario",
+      "question": "My emergency contact changed yesterday. Which screen do I use and how soon?",
+      "expected": [
+        "People:7"
+      ],
+      "reference": "Employees update their emergency contacts in People Hub under Personal details within seven days of a change."
+    },
+    {
+      "id": "Q015",
+      "kind": "Direct",
+      "question": "How much is the referral bonus and when is it paid?",
+      "expected": [
+        "People:8"
+      ],
+      "reference": "Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days."
+    },
+    {
+      "id": "Q016",
+      "kind": "Scenario",
+      "question": "My friend joined through my recommendation last week. When can I expect a payout and how much?",
+      "expected": [
+        "People:8"
+      ],
+      "reference": "Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days."
+    },
+    {
+      "id": "Q017",
+      "kind": "Direct",
+      "question": "What are the standard office hours and days?",
+      "expected": [
+        "Workplace:1"
+      ],
+      "reference": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone."
+    },
+    {
+      "id": "Q018",
+      "kind": "Scenario",
+      "question": "Can I visit the office at 8 am on a Saturday during regular opening hours?",
+      "expected": [
+        "Workplace:1"
+      ],
+      "reference": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone."
+    },
+    {
+      "id": "Q019",
+      "kind": "Direct",
+      "question": "How many remote days per week are allowed and who approves them?",
+      "expected": [
+        "Workplace:2"
+      ],
+      "reference": "Remote work is allowed up to three days a week with manager approval."
+    },
+    {
+      "id": "Q020",
+      "kind": "Scenario",
+      "question": "May I work from home four days each week if my supervisor agrees?",
+      "expected": [
+        "Workplace:2"
+      ],
+      "reference": "Remote work is allowed up to three days a week with manager approval."
+    },
+    {
+      "id": "Q021",
+      "kind": "Direct",
+      "question": "How far ahead can I book a meeting room and when does a booking expire?",
+      "expected": [
+        "Workplace:3"
+      ],
+      "reference": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes."
+    },
+    {
+      "id": "Q022",
+      "kind": "Scenario",
+      "question": "Where can I reserve a conference room for next week and how late can I check in?",
+      "expected": [
+        "Workplace:3"
+      ],
+      "reference": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes."
+    },
+    {
+      "id": "Q023",
+      "kind": "Direct",
+      "question": "What ID and supervision do visitors need?",
+      "expected": [
+        "Workplace:4"
+      ],
+      "reference": "Visitors must present photo ID at reception and remain with their host throughout the visit."
+    },
+    {
+      "id": "Q024",
+      "kind": "Scenario",
+      "question": "Can my guest walk around the office alone after showing identification?",
+      "expected": [
+        "Workplace:4"
+      ],
+      "reference": "Visitors must present photo ID at reception and remain with their host throughout the visit."
+    },
+    {
+      "id": "Q025",
+      "kind": "Direct",
+      "question": "Who handles lost badges and how long is a temporary pass valid?",
+      "expected": [
+        "Workplace:5"
+      ],
+      "reference": "Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day."
+    },
+    {
+      "id": "Q026",
+      "kind": "Scenario",
+      "question": "I misplaced my office card. Where do I report it and can I get in today?",
+      "expected": [
+        "Workplace:5"
+      ],
+      "reference": "Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day."
+    },
+    {
+      "id": "Q027",
+      "kind": "Direct",
+      "question": "How do I reserve employee parking and what does it cost?",
+      "expected": [
+        "Workplace:6"
+      ],
+      "reference": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees."
+    },
+    {
+      "id": "Q028",
+      "kind": "Scenario",
+      "question": "I need a space on Monday. By what time on the previous business day must I book, and is there a fee?",
+      "expected": [
+        "Workplace:6"
+      ],
+      "reference": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees."
+    },
+    {
+      "id": "Q029",
+      "kind": "Direct",
+      "question": "How long may I use a quiet booth and must I book it?",
+      "expected": [
+        "Workplace:7"
+      ],
+      "reference": "Quiet booths are limited to 45 minutes per person per day. No advance booking is needed."
+    },
+    {
+      "id": "Q030",
+      "kind": "Scenario",
+      "question": "Can I walk into a focus pod and stay for a full hour?",
+      "expected": [
+        "Workplace:7"
+      ],
+      "reference": "Quiet booths are limited to 45 minutes per person per day. No advance booking is needed."
+    },
+    {
+      "id": "Q031",
+      "kind": "Direct",
+      "question": "How do I request ergonomic equipment?",
+      "expected": [
+        "Workplace:8"
+      ],
+      "reference": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment."
+    },
+    {
+      "id": "Q032",
+      "kind": "Scenario",
+      "question": "I need a better desk chair for my posture. Which team handles it and what form do I attach?",
+      "expected": [
+        "Workplace:8"
+      ],
+      "reference": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment."
+    },
+    {
+      "id": "Q033",
+      "kind": "Direct",
+      "question": "When are travel expenses due and what must I include?",
+      "expected": [
+        "Finance:1"
+      ],
+      "reference": "Submit travel expenses within 30 days of returning. Include receipts and a project code."
+    },
+    {
+      "id": "Q034",
+      "kind": "Scenario",
+      "question": "I got back from a client trip yesterday. How long do I have to file and what evidence do I need?",
+      "expected": [
+        "Finance:1"
+      ],
+      "reference": "Submit travel expenses within 30 days of returning. Include receipts and a project code."
+    },
+    {
+      "id": "Q035",
+      "kind": "Direct",
+      "question": "What is the domestic hotel limit and who approves exceptions?",
+      "expected": [
+        "Finance:2"
+      ],
+      "reference": "Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval."
+    },
+    {
+      "id": "Q036",
+      "kind": "Scenario",
+      "question": "Can I book a $210 room before tax on a domestic trip without asking anyone?",
+      "expected": [
+        "Finance:2"
+      ],
+      "reference": "Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval."
+    },
+    {
+      "id": "Q037",
+      "kind": "Direct",
+      "question": "What is the daily business travel meal budget and what is excluded?",
+      "expected": [
+        "Finance:3"
+      ],
+      "reference": "The meal allowance for business travel is $55 per day. Alcohol is excluded."
+    },
+    {
+      "id": "Q038",
+      "kind": "Scenario",
+      "question": "Can I include wine with dinner while traveling and how much food spending is covered each day?",
+      "expected": [
+        "Finance:3"
+      ],
+      "reference": "The meal allowance for business travel is $55 per day. Alcohol is excluded."
+    },
+    {
+      "id": "Q039",
+      "kind": "Direct",
+      "question": "When is monthly payroll and when must banking changes arrive?",
+      "expected": [
+        "Finance:4"
+      ],
+      "reference": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th."
+    },
+    {
+      "id": "Q040",
+      "kind": "Scenario",
+      "question": "When will my salary land and what is the cutoff to redirect it to another account?",
+      "expected": [
+        "Finance:4"
+      ],
+      "reference": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th."
+    },
+    {
+      "id": "Q041",
+      "kind": "Direct",
+      "question": "When is a purchase order required?",
+      "expected": [
+        "Finance:5"
+      ],
+      "reference": "Purchases above $2,000 require a purchase order before the supplier starts work."
+    },
+    {
+      "id": "Q042",
+      "kind": "Scenario",
+      "question": "A vendor quoted $2,400. Can they start work while I arrange the PO?",
+      "expected": [
+        "Finance:5"
+      ],
+      "reference": "Purchases above $2,000 require a purchase order before the supplier starts work."
+    },
+    {
+      "id": "Q043",
+      "kind": "Direct",
+      "question": "Who must I notify about a lost corporate card and when?",
+      "expected": [
+        "Finance:6"
+      ],
+      "reference": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours."
+    },
+    {
+      "id": "Q044",
+      "kind": "Scenario",
+      "question": "My company credit card disappeared. Who should hear first and how long do I have to alert our finance team?",
+      "expected": [
+        "Finance:6"
+      ],
+      "reference": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours."
+    },
+    {
+      "id": "Q045",
+      "kind": "Direct",
+      "question": "What is the monthly home internet reimbursement and required evidence?",
+      "expected": [
+        "Finance:7"
+      ],
+      "reference": "Employees can claim home internet costs up to $40 monthly by attaching the latest invoice."
+    },
+    {
+      "id": "Q046",
+      "kind": "Scenario",
+      "question": "Will the company cover my entire $65 broadband bill if I provide the invoice?",
+      "expected": [
+        "Finance:7"
+      ],
+      "reference": "Employees can claim home internet costs up to $40 monthly by attaching the latest invoice."
+    },
+    {
+      "id": "Q047",
+      "kind": "Direct",
+      "question": "What is the standard flight booking process and who approves urgent bookings?",
+      "expected": [
+        "Finance:8"
+      ],
+      "reference": "Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval."
+    },
+    {
+      "id": "Q048",
+      "kind": "Scenario",
+      "question": "My flight leaves in three days. Which class and portal should I use and whose permission do I need?",
+      "expected": [
+        "Finance:8"
+      ],
+      "reference": "Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval."
+    },
+    {
+      "id": "Q049",
+      "kind": "Direct",
+      "question": "How do I renew VPN access and escalate a failure?",
+      "expected": [
+        "IT:1"
+      ],
+      "reference": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails."
+    },
+    {
+      "id": "Q050",
+      "kind": "Scenario",
+      "question": "My private network certificate expired. Where can I refresh it and who helps if it fails?",
+      "expected": [
+        "IT:1"
+      ],
+      "reference": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails."
+    },
+    {
+      "id": "Q051",
+      "kind": "Direct",
+      "question": "How should I handle PAY-504?",
+      "expected": [
+        "IT:2"
+      ],
+      "reference": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails."
+    },
+    {
+      "id": "Q052",
+      "kind": "Scenario",
+      "question": "A payment timed out with PAY-504 twice. Which service status should I check and who owns the escalation?",
+      "expected": [
+        "IT:2"
+      ],
+      "reference": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails."
+    },
+    {
+      "id": "Q053",
+      "kind": "Direct",
+      "question": "What steps resolve a SYNC-409 error?",
+      "expected": [
+        "IT:3"
+      ],
+      "reference": "For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support."
+    },
+    {
+      "id": "Q054",
+      "kind": "Scenario",
+      "question": "I see SYNC-409 after two people edited a document. Should I discard one version and whom do I contact?",
+      "expected": [
+        "IT:3"
+      ],
+      "reference": "For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support."
+    },
+    {
+      "id": "Q055",
+      "kind": "Direct",
+      "question": "When and where can I request a standard laptop replacement?",
+      "expected": [
+        "IT:4"
+      ],
+      "reference": "Request a standard laptop replacement after 36 months through the Hardware catalog."
+    },
+    {
+      "id": "Q056",
+      "kind": "Scenario",
+      "question": "My work computer is two years old. Is it due for a routine upgrade and which catalog handles it?",
+      "expected": [
+        "IT:4"
+      ],
+      "reference": "Request a standard laptop replacement after 36 months through the Hardware catalog."
+    },
+    {
+      "id": "Q057",
+      "kind": "Direct",
+      "question": "How do I request a software license?",
+      "expected": [
+        "IT:5"
+      ],
+      "reference": "Software licenses must be requested in App Center with a business justification and cost center."
+    },
+    {
+      "id": "Q058",
+      "kind": "Scenario",
+      "question": "I need a paid app. Where do I apply and which two details must I supply?",
+      "expected": [
+        "IT:5"
+      ],
+      "reference": "Software licenses must be requested in App Center with a business justification and cost center."
+    },
+    {
+      "id": "Q059",
+      "kind": "Direct",
+      "question": "What are the help desk hours and who handles weekends?",
+      "expected": [
+        "IT:6"
+      ],
+      "reference": "The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team."
+    },
+    {
+      "id": "Q060",
+      "kind": "Scenario",
+      "question": "Can I reach regular technical support at 8 pm on Friday and who covers Sunday?",
+      "expected": [
+        "IT:6"
+      ],
+      "reference": "The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team."
+    },
+    {
+      "id": "Q061",
+      "kind": "Direct",
+      "question": "How long are deleted shared drive files kept and who assists with recovery?",
+      "expected": [
+        "IT:7"
+      ],
+      "reference": "Deleted files remain in the shared drive recycle bin for 30 days. Contact Storage Support for recovery assistance."
+    },
+    {
+      "id": "Q062",
+      "kind": "Scenario",
+      "question": "I accidentally removed a shared file two weeks ago. Where might it be and who can help?",
+      "expected": [
+        "IT:7"
+      ],
+      "reference": "Deleted files remain in the shared drive recycle bin for 30 days. Contact Storage Support for recovery assistance."
+    },
+    {
+      "id": "Q063",
+      "kind": "Direct",
+      "question": "How long can I borrow a loaner laptop and what proof is needed?",
+      "expected": [
+        "IT:8"
+      ],
+      "reference": "Loaner laptops are available from the IT counter for up to five business days with a repair ticket."
+    },
+    {
+      "id": "Q064",
+      "kind": "Scenario",
+      "question": "My machine is in for repair. Where can I pick up a temporary one and for how long?",
+      "expected": [
+        "IT:8"
+      ],
+      "reference": "Loaner laptops are available from the IT counter for up to five business days with a repair ticket."
+    },
+    {
+      "id": "Q065",
+      "kind": "Direct",
+      "question": "What are the acknowledgment and update targets for priority one incidents?",
+      "expected": [
+        "Support:1"
+      ],
+      "reference": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes."
+    },
+    {
+      "id": "Q066",
+      "kind": "Scenario",
+      "question": "A customer has a P1 outage. When must we first respond and how often do we send progress reports?",
+      "expected": [
+        "Support:1"
+      ],
+      "reference": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes."
+    },
+    {
+      "id": "Q067",
+      "kind": "Direct",
+      "question": "What are the response and update targets for priority two incidents?",
+      "expected": [
+        "Support:2"
+      ],
+      "reference": "Priority two incidents require acknowledgment within two business hours and daily customer updates."
+    },
+    {
+      "id": "Q068",
+      "kind": "Scenario",
+      "question": "How quickly do we confirm a P2 case and how frequently do we follow up?",
+      "expected": [
+        "Support:2"
+      ],
+      "reference": "Priority two incidents require acknowledgment within two business hours and daily customer updates."
+    },
+    {
+      "id": "Q069",
+      "kind": "Direct",
+      "question": "What must escalation notes contain?",
+      "expected": [
+        "Support:3"
+      ],
+      "reference": "Escalation notes must include the ticket number, customer impact and troubleshooting already performed."
+    },
+    {
+      "id": "Q070",
+      "kind": "Scenario",
+      "question": "I'm handing a case to another team. What three details belong in the handoff notes?",
+      "expected": [
+        "Support:3"
+      ],
+      "reference": "Escalation notes must include the ticket number, customer impact and troubleshooting already performed."
+    },
+    {
+      "id": "Q071",
+      "kind": "Direct",
+      "question": "When do inactive tickets close and when is the reminder sent?",
+      "expected": [
+        "Support:4"
+      ],
+      "reference": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three."
+    },
+    {
+      "id": "Q072",
+      "kind": "Scenario",
+      "question": "The customer went silent. How long until the system nudges them and then closes the case?",
+      "expected": [
+        "Support:4"
+      ],
+      "reference": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three."
+    },
+    {
+      "id": "Q073",
+      "kind": "Direct",
+      "question": "Who approves refunds above $250 and where is the reason recorded?",
+      "expected": [
+        "Support:5"
+      ],
+      "reference": "Refunds above $250 need supervisor approval. Record the reason in the billing ticket."
+    },
+    {
+      "id": "Q074",
+      "kind": "Scenario",
+      "question": "Can I issue a $300 refund myself and where do I document why?",
+      "expected": [
+        "Support:5"
+      ],
+      "reference": "Refunds above $250 need supervisor approval. Record the reason in the billing ticket."
+    },
+    {
+      "id": "Q075",
+      "kind": "Direct",
+      "question": "Who owns the post-incident review and when is it due?",
+      "expected": [
+        "Support:6"
+      ],
+      "reference": "A post-incident review is due within three business days after a major incident ends. The incident lead owns it."
+    },
+    {
+      "id": "Q076",
+      "kind": "Scenario",
+      "question": "After restoring service from a major outage, who writes the retrospective and how soon?",
+      "expected": [
+        "Support:6"
+      ],
+      "reference": "A post-incident review is due within three business days after a major incident ends. The incident lead owns it."
+    },
+    {
+      "id": "Q077",
+      "kind": "Direct",
+      "question": "Which template and approval are required for public outage notices?",
+      "expected": [
+        "Support:7"
+      ],
+      "reference": "Use the Status Desk template for public outage notices. The communications lead must approve each notice."
+    },
+    {
+      "id": "Q078",
+      "kind": "Scenario",
+      "question": "We need to announce downtime publicly. Where is the approved format and who signs off?",
+      "expected": [
+        "Support:7"
+      ],
+      "reference": "Use the Status Desk template for public outage notices. The communications lead must approve each notice."
+    },
+    {
+      "id": "Q079",
+      "kind": "Direct",
+      "question": "How can a customer reopen a closed case and within what period?",
+      "expected": [
+        "Support:8"
+      ],
+      "reference": "Customers can reopen a closed support case within seven calendar days by replying to the closure email."
+    },
+    {
+      "id": "Q080",
+      "kind": "Scenario",
+      "question": "A customer wants to resume a ticket closed yesterday. Do they need a fresh request or can they reply?",
+      "expected": [
+        "Support:8"
+      ],
+      "reference": "Customers can reopen a closed support case within seven calendar days by replying to the closure email."
+    },
+    {
+      "id": "Q081",
+      "kind": "Multi-source",
+      "question": "What is the annual leave entitlement for new full-time hires and how many unused days can roll over?",
+      "expected": [
+        "People:1",
+        "People:2"
+      ],
+      "reference": "Employees may carry forward up to 10 unused leave days into the next calendar year. Submit the balance by December 15. New full-time employees receive 20 paid annual leave days, prorated in their first year."
+    },
+    {
+      "id": "Q082",
+      "kind": "Multi-source",
+      "question": "Compare the paperwork for four sick days with the notice period for parental leave.",
+      "expected": [
+        "People:3",
+        "People:4"
+      ],
+      "reference": "For sick leave lasting more than three consecutive working days, send a medical certificate to People Operations. Parental leave lasts 16 paid weeks. Give HR at least six weeks of notice before the start date."
+    },
+    {
+      "id": "Q083",
+      "kind": "Multi-source",
+      "question": "I need a training course and a software license. What approvals and details are needed for each?",
+      "expected": [
+        "People:5",
+        "IT:5"
+      ],
+      "reference": "The learning allowance covers approved courses up to $800 per calendar year. Obtain manager sign-off before enrollment. Software licenses must be requested in App Center with a business justification and cost center."
+    },
+    {
+      "id": "Q084",
+      "kind": "Multi-source",
+      "question": "How long before I qualify for an internal transfer, and how long must my referral stay before I get paid?",
+      "expected": [
+        "People:6",
+        "People:8"
+      ],
+      "reference": "Internal transfers require nine months in the current role and approval from both managers. Employees who refer a candidate receive a $500 bonus after the new hire completes 90 days."
+    },
+    {
+      "id": "Q085",
+      "kind": "Multi-source",
+      "question": "Compare the weekday opening hours of the office and the IT help desk.",
+      "expected": [
+        "Workplace:1",
+        "IT:6"
+      ],
+      "reference": "Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone. The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team."
+    },
+    {
+      "id": "Q086",
+      "kind": "Multi-source",
+      "question": "How often may I work from home and how much of my internet bill can I claim?",
+      "expected": [
+        "Workplace:2",
+        "Finance:7"
+      ],
+      "reference": "Remote work is allowed up to three days a week with manager approval. Employees can claim home internet costs up to $40 monthly by attaching the latest invoice."
+    },
+    {
+      "id": "Q087",
+      "kind": "Multi-source",
+      "question": "Compare meeting room reservations with quiet booth booking rules and time limits.",
+      "expected": [
+        "Workplace:3",
+        "Workplace:7"
+      ],
+      "reference": "Book meeting rooms in Roomboard up to 14 days in advance. Unclaimed bookings expire after 10 minutes. Quiet booths are limited to 45 minutes per person per day. No advance booking is needed."
+    },
+    {
+      "id": "Q088",
+      "kind": "Multi-source",
+      "question": "What do visitors show at reception and how long is a temporary pass for an employee with a missing badge?",
+      "expected": [
+        "Workplace:4",
+        "Workplace:5"
+      ],
+      "reference": "Visitors must present photo ID at reception and remain with their host throughout the visit. Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day."
+    },
+    {
+      "id": "Q089",
+      "kind": "Multi-source",
+      "question": "How do I reserve Monday parking and when does the office open on Monday?",
+      "expected": [
+        "Workplace:6",
+        "Workplace:1"
+      ],
+      "reference": "Reserve a parking space in ParkDesk by 6 pm the previous business day. Parking is free for employees. Office hours are 9 am to 5 pm, Monday through Friday, in the local time zone."
+    },
+    {
+      "id": "Q090",
+      "kind": "Multi-source",
+      "question": "Where do I request ergonomic furniture and a routine laptop upgrade?",
+      "expected": [
+        "Workplace:8",
+        "IT:4"
+      ],
+      "reference": "Ergonomic equipment requests go to Workplace Services with a completed workstation assessment. Request a standard laptop replacement after 36 months through the Hardware catalog."
+    },
+    {
+      "id": "Q091",
+      "kind": "Multi-source",
+      "question": "What is my domestic hotel cap and how long after the trip can I file expenses?",
+      "expected": [
+        "Finance:1",
+        "Finance:2"
+      ],
+      "reference": "Submit travel expenses within 30 days of returning. Include receipts and a project code. Domestic hotels are reimbursed up to $180 per night before tax. Higher rates require prior Finance approval."
+    },
+    {
+      "id": "Q092",
+      "kind": "Multi-source",
+      "question": "What is the meal allowance for a business trip and how far ahead must I book the flight?",
+      "expected": [
+        "Finance:3",
+        "Finance:8"
+      ],
+      "reference": "The meal allowance for business travel is $55 per day. Alcohol is excluded. Book economy flights through TripDesk at least seven days before departure. Urgent bookings require director approval."
+    },
+    {
+      "id": "Q093",
+      "kind": "Multi-source",
+      "question": "What deadlines apply to changing payroll bank details and updating emergency contacts?",
+      "expected": [
+        "Finance:4",
+        "People:7"
+      ],
+      "reference": "Payroll runs on the last business day of each month. Bank detail changes must reach Payroll by the 15th. Employees update their emergency contacts in People Hub under Personal details within seven days of a change."
+    },
+    {
+      "id": "Q094",
+      "kind": "Multi-source",
+      "question": "I need a $3,000 software license from a supplier. What must I include in the license request and when is the PO needed?",
+      "expected": [
+        "Finance:5",
+        "IT:5"
+      ],
+      "reference": "Purchases above $2,000 require a purchase order before the supplier starts work. Software licenses must be requested in App Center with a business justification and cost center."
+    },
+    {
+      "id": "Q095",
+      "kind": "Multi-source",
+      "question": "I lost my company credit card and office badge. Who needs to know about each?",
+      "expected": [
+        "Finance:6",
+        "Workplace:5"
+      ],
+      "reference": "Corporate card holders must report missing cards to the card issuer immediately and notify Finance within 24 hours. Report a lost access badge to Facilities immediately. Reception issues a temporary pass valid for one day."
+    },
+    {
+      "id": "Q096",
+      "kind": "Multi-source",
+      "question": "How do I renew my VPN certificate and who handles IT incidents on weekends?",
+      "expected": [
+        "IT:1",
+        "IT:6"
+      ],
+      "reference": "To renew VPN access, open the IT portal and select Renew VPN certificate. Contact IT if that fails. The help desk is staffed from 7 am to 9 pm on weekdays. Weekend incidents go to the on-call team."
+    },
+    {
+      "id": "Q097",
+      "kind": "Multi-source",
+      "question": "Which teams handle a repeated PAY-504 failure and a SYNC-409 conflict respectively?",
+      "expected": [
+        "IT:2",
+        "IT:3"
+      ],
+      "reference": "For error PAY-504, check payment service status before retrying. Escalate to Payments Operations if the second attempt fails. For SYNC-409, save both file copies and open a conflict ticket with Collaboration Support."
+    },
+    {
+      "id": "Q098",
+      "kind": "Multi-source",
+      "question": "How long until a routine laptop replacement and how long may I keep a loaner during repairs?",
+      "expected": [
+        "IT:4",
+        "IT:8"
+      ],
+      "reference": "Request a standard laptop replacement after 36 months through the Hardware catalog. Loaner laptops are available from the IT counter for up to five business days with a repair ticket."
+    },
+    {
+      "id": "Q099",
+      "kind": "Multi-source",
+      "question": "Compare acknowledgment targets and update frequencies for priority one and priority two incidents.",
+      "expected": [
+        "Support:1",
+        "Support:2"
+      ],
+      "reference": "Priority one incidents require acknowledgment within 15 minutes and customer updates every 30 minutes. Priority two incidents require acknowledgment within two business hours and daily customer updates."
+    },
+    {
+      "id": "Q100",
+      "kind": "Multi-source",
+      "question": "When does a silent support ticket close and how can a customer reopen it?",
+      "expected": [
+        "Support:4",
+        "Support:8"
+      ],
+      "reference": "Support tickets close automatically after five business days without a customer reply. A reminder is sent on day three. Customers can reopen a closed support case within seven calendar days by replying to the closure email."
+    },
+    {
+      "id": "Q101",
+      "kind": "Unsupported",
+      "question": "How many paid days off are provided for adopting a pet?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q102",
+      "kind": "Unsupported",
+      "question": "What is the relocation reimbursement limit for overseas hires?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q103",
+      "kind": "Unsupported",
+      "question": "Which dental insurance plan includes orthodontics?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q104",
+      "kind": "Unsupported",
+      "question": "How much is the annual performance bonus for managers?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q105",
+      "kind": "Unsupported",
+      "question": "Does our office cafeteria serve breakfast on Fridays?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q106",
+      "kind": "Unsupported",
+      "question": "Which bus route stops closest to headquarters?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q107",
+      "kind": "Unsupported",
+      "question": "What is the Wi-Fi password for visitors?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q108",
+      "kind": "Unsupported",
+      "question": "How much does an electric vehicle charger cost per hour in the parking lot?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q109",
+      "kind": "Unsupported",
+      "question": "What is the maximum hotel reimbursement for international travel?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q110",
+      "kind": "Unsupported",
+      "question": "How much can I claim for a personal mobile phone subscription?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q111",
+      "kind": "Unsupported",
+      "question": "What is the tax withholding percentage on salary?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q112",
+      "kind": "Unsupported",
+      "question": "Which airline loyalty program must employees join?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q113",
+      "kind": "Unsupported",
+      "question": "What does error PAY-712 indicate?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q114",
+      "kind": "Unsupported",
+      "question": "Who approves the purchase of a personal gaming console?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q115",
+      "kind": "Unsupported",
+      "question": "What is the phone number for the weekend on-call team?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q116",
+      "kind": "Unsupported",
+      "question": "When does the next IT maintenance window start?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q117",
+      "kind": "Unsupported",
+      "question": "What is the acknowledgment target for priority four incidents?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q118",
+      "kind": "Unsupported",
+      "question": "What percentage discount can I give a dissatisfied customer?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q119",
+      "kind": "Unsupported",
+      "question": "Which languages does our customer chat service support?",
+      "expected": [],
+      "reference": null
+    },
+    {
+      "id": "Q120",
+      "kind": "Unsupported",
+      "question": "What is the direct email address of the communications lead?",
+      "expected": [],
+      "reference": null
+    }
+  ]
+}

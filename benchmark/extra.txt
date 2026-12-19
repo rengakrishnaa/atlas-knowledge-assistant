@@ -1,0 +1,40 @@
+1,2|What is the annual leave entitlement for new full-time hires and how many unused days can roll over?
+3,4|Compare the paperwork for four sick days with the notice period for parental leave.
+5,29|I need a training course and a software license. What approvals and details are needed for each?
+6,8|How long before I qualify for an internal transfer, and how long must my referral stay before I get paid?
+9,30|Compare the weekday opening hours of the office and the IT help desk.
+10,23|How often may I work from home and how much of my internet bill can I claim?
+11,15|Compare meeting room reservations with quiet booth booking rules and time limits.
+12,13|What do visitors show at reception and how long is a temporary pass for an employee with a missing badge?
+14,9|How do I reserve Monday parking and when does the office open on Monday?
+16,28|Where do I request ergonomic furniture and a routine laptop upgrade?
+17,18|What is my domestic hotel cap and how long after the trip can I file expenses?
+19,24|What is the meal allowance for a business trip and how far ahead must I book the flight?
+20,7|What deadlines apply to changing payroll bank details and updating emergency contacts?
+21,29|I need a $3,000 software license from a supplier. What must I include in the license request and when is the PO needed?
+22,13|I lost my company credit card and office badge. Who needs to know about each?
+25,30|How do I renew my VPN certificate and who handles IT incidents on weekends?
+26,27|Which teams handle a repeated PAY-504 failure and a SYNC-409 conflict respectively?
+28,32|How long until a routine laptop replacement and how long may I keep a loaner during repairs?
+33,34|Compare acknowledgment targets and update frequencies for priority one and priority two incidents.
+36,40|When does a silent support ticket close and how can a customer reopen it?
+-|How many paid days off are provided for adopting a pet?
+-|What is the relocation reimbursement limit for overseas hires?
+-|Which dental insurance plan includes orthodontics?
+-|How much is the annual performance bonus for managers?
+-|Does our office cafeteria serve breakfast on Fridays?
+-|Which bus route stops closest to headquarters?
+-|What is the Wi-Fi password for visitors?
+-|How much does an electric vehicle charger cost per hour in the parking lot?
+-|What is the maximum hotel reimbursement for international travel?
+-|How much can I claim for a personal mobile phone subscription?
+-|What is the tax withholding percentage on salary?
+-|Which airline loyalty program must employees join?
+-|What does error PAY-712 indicate?
+-|Who approves the purchase of a personal gaming console?
+-|What is the phone number for the weekend on-call team?
+-|When does the next IT maintenance window start?
+-|What is the acknowledgment target for priority four incidents?
+-|What percentage discount can I give a dissatisfied customer?
+-|Which languages does our customer chat service support?
+-|What is the direct email address of the communications lead?

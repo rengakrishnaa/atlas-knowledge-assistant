@@ -1,0 +1,80 @@
+name: atlas
+services:
+  benchmark:
+    profiles: ["evaluation"]
+    build:
+      context: .
+      dockerfile: Dockerfile.benchmark
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      JUDGE_MODEL: ${JUDGE_MODEL:-openai/gpt-oss-120b}
+    volumes:
+      - ./benchmark:/bench:ro
+      - ./.data/benchmark:/results
+      - ./mlruns:/judge/mlruns
+      - data:/srv/.data:ro
+  judge:
+    profiles: ["evaluation"]
+    build:
+      context: .
+      dockerfile: Dockerfile.judge
+    image: atlas-judge
+    environment:
+      ATLAS_URL: http://app:8080
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      JUDGE_MODEL: ${JUDGE_MODEL:-openai/gpt-oss-120b}
+    volumes:
+      - ./mlruns:/judge/mlruns
+      - ./scripts/judge.py:/judge/judge.py:ro
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: atlas
+      POSTGRES_PASSWORD: atlas-local
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres -d atlas"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  migrate:
+    build: .
+    command: ["sh", "-c", "python scripts/local_db.py && alembic upgrade head"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://atlas_demo:local-only@db/workspace
+    depends_on:
+      db:
+        condition: service_healthy
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://atlas_demo:local-only@db/workspace
+      DEMO: ${DEMO:-true}
+      MODELS: ${MODELS:-true}
+      HF_HUB_DISABLE_XET: "1"
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      MODEL_PRICES_USD:
+      OTEL_SERVICE_NAME: ${OTEL_SERVICE_NAME:-atlas}
+      OTEL_EXPORTER_OTLP_ENDPOINT: ${OTEL_EXPORTER_OTLP_ENDPOINT:-}
+      OTEL_EXPORTER_OTLP_HEADERS: ${OTEL_EXPORTER_OTLP_HEADERS:-}
+      SLACK_SECRET: ${SLACK_SECRET:-}
+      INTEGRATION_ORG: ${INTEGRATION_ORG:-}
+      JIRA_URL: ${JIRA_URL:-}
+      JIRA_PROJECT: ${JIRA_PROJECT:-}
+      JIRA_EMAIL: ${JIRA_EMAIL:-}
+      JIRA_TOKEN: ${JIRA_TOKEN:-}
+    volumes:
+      - data:/srv/.data
+      - ./benchmark:/srv/benchmark:ro
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:8080:8080"
+volumes:
+  postgres:
+  data:
+    name: atlas_data
+    external: false

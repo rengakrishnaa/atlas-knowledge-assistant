@@ -1,0 +1,15 @@
+.git
+.env*
+.data
+mlruns/
+.venv
+web/node_modules
+web/dist
+**/__pycache__
+*.tf*
+infra/
+docs/
+**/.env*
+**/.terraform
+*.log
+.pytest_cache

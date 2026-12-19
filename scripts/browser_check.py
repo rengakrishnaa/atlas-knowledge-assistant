@@ -1,0 +1,26 @@
+from playwright.sync_api import sync_playwright, expect
+import os
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(channel="chrome" if os.name == "nt" else None)
+    page = browser.new_page(viewport={"width": 1366, "height": 830})
+    page.set_default_timeout(90000)
+    page.on("pageerror", lambda err: print(err))
+    page.goto("http://127.0.0.1:8080")
+    page.get_by_text("Explore demo workspace").click()
+    expect(page.get_by_text("What would you like to know?")).to_be_visible()
+    page.screenshot(path=".data/home.png")
+    page.locator(".suggestions button").first.click()
+    expect(page.locator("article p").last).to_contain_text("10 unused")
+    page.locator(".cite").last.click()
+    expect(page.locator("blockquote")).to_contain_text("10 unused")
+    page.screenshot(path=".data/evidence.png")
+    page.get_by_label("Close").click()
+    page.get_by_title("Helpful", exact=True).last.click()
+    page.get_by_role("button", name="Library").first.click()
+    expect(page.locator(".item").first).to_be_visible()
+    page.set_viewport_size({"width": 390, "height": 844})
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    page.screenshot(path=".data/mobile.png")
+    browser.close()
+    print("PASS login, ask, evidence, feedback, library, mobile")

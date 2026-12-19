@@ -1,0 +1,470 @@
+[
+  {
+    "model": "openai/gpt-oss-20b",
+    "checks": [
+      {
+        "id": "missing",
+        "question": "What is the international hotel reimbursement limit?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 369,
+        "citations": []
+      },
+      {
+        "id": "plural",
+        "question": "What is the international reimbursement limit for hotels?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 375,
+        "citations": []
+      },
+      {
+        "id": "home",
+        "question": "What is the domestic hotel reimbursement limit?",
+        "answer": "The domestic hotel reimbursement limit is $180 per night before tax.",
+        "mode": "groq",
+        "tokens": 369,
+        "citations": [
+          [
+            "domestic.txt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "away",
+        "question": "What is the international hotel reimbursement limit?",
+        "answer": "The international hotel reimbursement limit is $250 per night before tax.",
+        "mode": "groq",
+        "tokens": 395,
+        "citations": [
+          [
+            "foreign.txt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "alias",
+        "question": "How much can I claim for hotels overseas?",
+        "answer": "You can claim up to $250 per night for international hotels before tax.",
+        "mode": "groq",
+        "tokens": 399,
+        "citations": [
+          [
+            "foreign.txt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "Q101",
+        "question": "How many paid days off are provided for adopting a pet?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 538,
+        "citations": []
+      },
+      {
+        "id": "Q102",
+        "question": "What is the relocation reimbursement limit for overseas hires?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 487,
+        "citations": []
+      },
+      {
+        "id": "Q103",
+        "question": "Which dental insurance plan includes orthodontics?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 0,
+        "citations": []
+      },
+      {
+        "id": "Q104",
+        "question": "How much is the annual performance bonus for managers?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 493,
+        "citations": []
+      },
+      {
+        "id": "Q105",
+        "question": "Does our office cafeteria serve breakfast on Fridays?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 378,
+        "citations": []
+      },
+      {
+        "id": "Q106",
+        "question": "Which bus route stops closest to headquarters?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 350,
+        "citations": []
+      },
+      {
+        "id": "Q107",
+        "question": "What is the Wi-Fi password for visitors?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 372,
+        "citations": []
+      },
+      {
+        "id": "Q108",
+        "question": "How much does an electric vehicle charger cost per hour in the parking lot?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 493,
+        "citations": []
+      },
+      {
+        "id": "Q109",
+        "question": "What is the maximum hotel reimbursement for international travel?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 479,
+        "citations": []
+      },
+      {
+        "id": "Q110",
+        "question": "How much can I claim for a personal mobile phone subscription?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 440,
+        "citations": []
+      },
+      {
+        "id": "Q111",
+        "question": "What is the tax withholding percentage on salary?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 447,
+        "citations": []
+      },
+      {
+        "id": "Q112",
+        "question": "Which airline loyalty program must employees join?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 485,
+        "citations": []
+      },
+      {
+        "id": "Q113",
+        "question": "What does error PAY-712 indicate?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 447,
+        "citations": []
+      },
+      {
+        "id": "Q114",
+        "question": "Who approves the purchase of a personal gaming console?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 472,
+        "citations": []
+      },
+      {
+        "id": "Q115",
+        "question": "What is the phone number for the weekend on-call team?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 464,
+        "citations": []
+      },
+      {
+        "id": "Q116",
+        "question": "When does the next IT maintenance window start?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 402,
+        "citations": []
+      },
+      {
+        "id": "Q117",
+        "question": "What is the acknowledgment target for priority four incidents?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 500,
+        "citations": []
+      },
+      {
+        "id": "Q118",
+        "question": "What percentage discount can I give a dissatisfied customer?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 485,
+        "citations": []
+      },
+      {
+        "id": "Q119",
+        "question": "Which languages does our customer chat service support?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 479,
+        "citations": []
+      },
+      {
+        "id": "Q120",
+        "question": "What is the direct email address of the communications lead?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 506,
+        "citations": []
+      },
+      {
+        "id": "supported",
+        "question": "How much can I claim for home internet?",
+        "answer": "You can claim up to $40 per month for home internet costs.",
+        "mode": "groq",
+        "tokens": 373,
+        "citations": [
+          [
+            "Finance.txt",
+            7
+          ]
+        ]
+      }
+    ],
+    "failures": []
+  },
+  {
+    "model": "qwen/qwen3.8-27b",
+    "checks": [
+      {
+        "id": "missing",
+        "question": "What is the international hotel reimbursement limit?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 203,
+        "citations": []
+      },
+      {
+        "id": "plural",
+        "question": "What is the international reimbursement limit for hotels?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 204,
+        "citations": []
+      },
+      {
+        "id": "home",
+        "question": "What is the domestic hotel reimbursement limit?",
+        "answer": "Domestic hotels are reimbursed up to $180 per night before tax.",
+        "mode": "groq",
+        "tokens": 221,
+        "citations": [
+          [
+            "domestic.txt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "away",
+        "question": "What is the international hotel reimbursement limit?",
+        "answer": "International hotels are reimbursed up to $250 per night before tax.",
+        "mode": "groq",
+        "tokens": 249,
+        "citations": [
+          [
+            "foreign.txt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "alias",
+        "question": "How much can I claim for hotels overseas?",
+        "answer": "International hotels are reimbursed up to $250 per night before tax.",
+        "mode": "groq",
+        "tokens": 250,
+        "citations": [
+          [
+            "foreign.txt",
+            1
+          ]
+        ]
+      },
+      {
+        "id": "Q101",
+        "question": "How many paid days off are provided for adopting a pet?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 340,
+        "citations": []
+      },
+      {
+        "id": "Q102",
+        "question": "What is the relocation reimbursement limit for overseas hires?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 345,
+        "citations": []
+      },
+      {
+        "id": "Q103",
+        "question": "Which dental insurance plan includes orthodontics?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 0,
+        "citations": []
+      },
+      {
+        "id": "Q104",
+        "question": "How much is the annual performance bonus for managers?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 301,
+        "citations": []
+      },
+      {
+        "id": "Q105",
+        "question": "Does our office cafeteria serve breakfast on Fridays?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 208,
+        "citations": []
+      },
+      {
+        "id": "Q106",
+        "question": "Which bus route stops closest to headquarters?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 209,
+        "citations": []
+      },
+      {
+        "id": "Q107",
+        "question": "What is the Wi-Fi password for visitors?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 204,
+        "citations": []
+      },
+      {
+        "id": "Q108",
+        "question": "How much does an electric vehicle charger cost per hour in the parking lot?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 344,
+        "citations": []
+      },
+      {
+        "id": "Q109",
+        "question": "What is the maximum hotel reimbursement for international travel?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 299,
+        "citations": []
+      },
+      {
+        "id": "Q110",
+        "question": "How much can I claim for a personal mobile phone subscription?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 237,
+        "citations": []
+      },
+      {
+        "id": "Q111",
+        "question": "What is the tax withholding percentage on salary?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 282,
+        "citations": []
+      },
+      {
+        "id": "Q112",
+        "question": "Which airline loyalty program must employees join?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 334,
+        "citations": []
+      },
+      {
+        "id": "Q113",
+        "question": "What does error PAY-712 indicate?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 246,
+        "citations": []
+      },
+      {
+        "id": "Q114",
+        "question": "Who approves the purchase of a personal gaming console?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 236,
+        "citations": []
+      },
+      {
+        "id": "Q115",
+        "question": "What is the phone number for the weekend on-call team?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 244,
+        "citations": []
+      },
+      {
+        "id": "Q116",
+        "question": "When does the next IT maintenance window start?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 236,
+        "citations": []
+      },
+      {
+        "id": "Q117",
+        "question": "What is the acknowledgment target for priority four incidents?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 303,
+        "citations": []
+      },
+      {
+        "id": "Q118",
+        "question": "What percentage discount can I give a dissatisfied customer?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 323,
+        "citations": []
+      },
+      {
+        "id": "Q119",
+        "question": "Which languages does our customer chat service support?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 321,
+        "citations": []
+      },
+      {
+        "id": "Q120",
+        "question": "What is the direct email address of the communications lead?",
+        "answer": "I couldn't verify this in the available documents.",
+        "mode": "abstained",
+        "tokens": 273,
+        "citations": []
+      },
+      {
+        "id": "supported",
+        "question": "How much can I claim for home internet?",
+        "answer": "Employees can claim home internet costs up to $40 monthly by attaching the latest invoice.",
+        "mode": "groq",
+        "tokens": 224,
+        "citations": [
+          [
+            "Finance.txt",
+            7
+          ]
+        ]
+      }
+    ],
+    "failures": []
+  }
+]

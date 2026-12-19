@@ -1,0 +1,21 @@
+[project]
+name = "atlas-knowledge"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+"opentelemetry-sdk>=1.46,<2", "opentelemetry-exporter-otlp-proto-http>=1.46,<2",
+"fastapi>=0.115,<1", "uvicorn[standard]>=0.34", "sqlalchemy>=2.0,<2.1", "alembic",
+"psycopg[binary]>=3.2","pgvector","pydantic-settings","pyjwt>=2.10","argon2-cffi",
+"python-multipart","httpx","pypdf","python-docx","rank-bm25","numpy","groq","google-cloud-storage"
+]
+[project.optional-dependencies]
+models = ["fastembed>=0.6"]
+[dependency-groups]
+dev = ["pytest","ruff","pytest-cov","reportlab","playwright"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

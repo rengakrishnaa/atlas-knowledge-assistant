@@ -1,0 +1,104 @@
+{
+  "judge": "openai/gpt-oss-120b",
+  "results": [
+    {
+      "question": "How many days of leave carry forward?",
+      "answer": "Employees can carry forward up to 10 unused leave days into the next calendar year.",
+      "stats": {
+        "ms": 2192,
+        "retrieval_ms": 1347,
+        "tokens": 402,
+        "mode": "groq"
+      },
+      "references": [
+        {
+          "name": "Employee handbook.txt",
+          "line": 1,
+          "excerpt": "Employees can carry forward up to 10 unused leave days into the next calendar year. Submit your balance for approval by December 15."
+        }
+      ],
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What are the office hours?",
+      "answer": "The office hours are from 9\u202fam to 5\u202fpm, Monday to Friday.",
+      "stats": {
+        "ms": 689,
+        "retrieval_ms": 14,
+        "tokens": 295,
+        "mode": "groq"
+      },
+      "references": [
+        {
+          "name": "Workplace guide.txt",
+          "line": 2,
+          "excerpt": "Office hours are 9 am to 5 pm, Monday to Friday."
+        }
+      ],
+      "faithfulness": 1.0
+    },
+    {
+      "question": "When do I submit travel expenses?",
+      "answer": "You should submit travel expenses within 30 days of your return, including receipts and a project code.",
+      "stats": {
+        "ms": 504,
+        "retrieval_ms": 28,
+        "tokens": 362,
+        "mode": "groq"
+      },
+      "references": [
+        {
+          "name": "Expense guidelines.txt",
+          "line": 1,
+          "excerpt": "Submit travel expenses within 30 days of your return. Include receipts and a project code."
+        }
+      ],
+      "faithfulness": 1.0
+    },
+    {
+      "question": "How can I renew VPN access?",
+      "answer": "To renew your VPN access, open the IT portal and select Renew VPN certificate. If you encounter any issues, contact IT for assistance.",
+      "stats": {
+        "ms": 593,
+        "retrieval_ms": 19,
+        "tokens": 311,
+        "mode": "groq"
+      },
+      "references": [
+        {
+          "name": "IT support.txt",
+          "line": 1,
+          "excerpt": "To reset your VPN access, open the IT portal and select Renew VPN certificate. Contact IT if the issue persists."
+        }
+      ],
+      "faithfulness": 1.0
+    },
+    {
+      "question": "What is the relocation benefit?",
+      "answer": "I couldn't verify this in the available documents.",
+      "stats": {
+        "ms": 10,
+        "retrieval_ms": 10,
+        "tokens": 0,
+        "mode": "abstained"
+      },
+      "references": []
+    },
+    {
+      "question": "How many days of paid leave do I get for adopting a pet?",
+      "answer": "I couldn't verify this in the available documents.",
+      "stats": {
+        "ms": 540,
+        "retrieval_ms": 38,
+        "tokens": 533,
+        "mode": "abstained"
+      },
+      "references": []
+    }
+  ],
+  "summary": {
+    "mean_faithfulness": 1.0,
+    "scored": 4,
+    "abstained": 2
+  }
+}

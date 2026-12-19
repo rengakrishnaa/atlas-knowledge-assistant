@@ -1,0 +1,5 @@
+FROM atlas-app AS inference
+FROM atlas-judge
+COPY --from=inference /srv/.venv /srv/.venv
+ENV GIT_PYTHON_REFRESH=quiet HF_HUB_OFFLINE=1 FASTEMBED_CACHE_PATH=/srv/.data/models
+ENTRYPOINT ["sh","-c","exec /root/.cache/uv/environments-v2/judge-*/bin/python -u /bench/score.py"]
